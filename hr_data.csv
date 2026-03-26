@@ -1,0 +1,1471 @@
+Age,Department,JobRole,EducationField,SalaryBand,YearsAtCompany,YearsSinceLastPromotion,OverTime,JobSatisfaction,WorkLifeBalance,DistanceFromHome,NumCompaniesWorked,PerformanceRating,Attrition
+50,R&D,Engineer,Marketing,Low,2,4,0,2,2,4,2,4,0
+40,Marketing,Engineer,Medical,Medium,12,2,1,1,4,24,4,3,0
+33,Finance,Manager,Marketing,Medium,0,0,0,2,4,5,1,3,0
+44,HR,Analyst,Technical Degree,Low,2,4,1,4,1,6,1,3,0
+46,Sales,Analyst,Marketing,Medium,1,3,0,3,1,5,2,3,0
+24,Sales,Director,Other,Medium,1,0,1,1,1,7,4,3,0
+41,Sales,Analyst,Medical,High,0,1,0,1,4,5,2,3,0
+42,IT,Analyst,Other,High,1,0,1,1,1,1,0,4,0
+33,HR,Analyst,Marketing,High,5,1,0,1,1,19,1,3,0
+48,Finance,Director,Other,Low,2,0,1,1,1,5,2,3,0
+34,Sales,Executive,Life Sciences,Low,3,1,1,1,2,8,3,3,0
+37,Marketing,Analyst,Marketing,High,3,2,0,4,3,1,0,3,0
+34,IT,Analyst,Other,Medium,14,2,0,3,3,1,1,3,0
+36,Sales,Manager,Technical Degree,Low,16,3,0,4,4,2,3,3,0
+26,Sales,Manager,Marketing,High,4,5,1,4,4,10,4,4,0
+23,Sales,Analyst,Life Sciences,High,2,0,0,3,2,1,3,3,0
+50,R&D,Executive,Technical Degree,Medium,0,0,0,4,3,21,3,3,0
+28,R&D,Analyst,Marketing,Low,21,5,0,2,1,2,2,3,1
+27,R&D,Analyst,Technical Degree,High,0,0,0,4,1,2,3,3,0
+18,Sales,Analyst,Marketing,Medium,2,11,1,1,4,1,0,3,1
+30,HR,Specialist,Marketing,High,2,5,0,2,3,1,4,3,0
+24,Sales,Executive,Medical,High,2,2,0,2,4,13,3,3,0
+50,Sales,Engineer,Other,High,1,11,1,3,4,18,3,3,0
+45,R&D,Analyst,Marketing,Medium,10,0,0,4,1,8,2,3,0
+29,R&D,Engineer,Life Sciences,Low,0,1,0,4,1,1,2,3,0
+56,IT,Executive,Other,High,7,3,0,2,3,3,0,3,0
+44,Sales,Analyst,Medical,High,0,1,0,4,4,5,0,3,0
+33,R&D,Engineer,Other,High,0,7,0,4,2,27,3,3,0
+18,HR,Director,Other,Low,16,0,1,3,3,2,6,3,0
+56,Sales,Engineer,Marketing,Low,1,2,0,2,4,11,1,3,0
+23,HR,Executive,Life Sciences,Very High,12,2,0,1,3,5,1,3,0
+21,Sales,Analyst,Marketing,High,5,3,0,2,3,3,0,3,0
+45,Sales,Specialist,Life Sciences,Very High,0,0,0,3,3,5,2,3,0
+57,Marketing,Executive,Life Sciences,High,21,1,1,3,2,1,2,3,0
+48,Marketing,Specialist,Technical Degree,Medium,1,5,0,3,2,14,4,3,0
+41,IT,Analyst,Marketing,High,13,0,0,4,1,2,3,3,0
+41,R&D,Engineer,Medical,Very High,1,5,0,2,1,11,3,4,0
+43,Sales,Director,Other,Medium,13,2,0,4,4,1,0,3,0
+42,Finance,Director,Technical Degree,High,0,4,0,4,3,27,2,3,0
+38,R&D,Executive,Medical,Low,5,3,0,2,4,1,1,4,0
+36,Sales,Executive,Marketing,Medium,10,0,0,3,1,19,1,3,0
+35,R&D,Executive,Life Sciences,High,19,2,1,1,2,14,7,3,0
+29,Sales,Manager,Marketing,Medium,16,6,0,1,1,30,5,3,0
+33,Marketing,Director,Marketing,Low,11,1,1,2,4,5,1,3,0
+20,Sales,Director,Technical Degree,Medium,15,10,1,2,1,11,1,3,0
+35,Finance,Analyst,Medical,Low,1,1,0,3,4,4,2,3,0
+27,R&D,Manager,Technical Degree,Low,2,0,0,2,4,1,1,3,0
+26,R&D,Executive,Medical,Medium,2,1,0,2,4,5,4,3,0
+37,R&D,Executive,Technical Degree,Very High,3,9,0,3,4,1,3,3,0
+48,Sales,Specialist,Other,Medium,3,1,0,3,1,30,3,3,0
+44,Marketing,Manager,Life Sciences,Low,5,6,0,4,4,1,3,3,0
+21,IT,Engineer,Life Sciences,Low,1,6,0,2,4,8,0,3,0
+27,Marketing,Director,Life Sciences,High,8,1,0,1,3,8,3,3,0
+44,IT,Analyst,Other,Medium,1,0,0,2,4,6,3,3,0
+27,HR,Engineer,Other,High,2,3,0,1,1,9,1,3,0
+33,Marketing,Engineer,Life Sciences,High,4,1,0,1,4,1,5,3,0
+40,Sales,Analyst,Life Sciences,High,11,4,0,1,2,7,3,3,0
+27,Sales,Executive,Medical,Medium,9,1,0,4,2,3,3,3,0
+36,Sales,Director,Medical,High,7,1,0,3,4,25,2,3,0
+23,R&D,Specialist,Marketing,Medium,1,4,0,3,2,12,1,3,0
+30,R&D,Executive,Technical Degree,Very High,5,1,0,4,2,30,3,3,0
+38,Sales,Executive,Medical,High,0,1,0,3,1,1,3,4,0
+21,IT,Manager,Medical,Medium,3,1,0,4,3,3,2,3,0
+39,R&D,Engineer,Medical,Medium,3,1,1,2,2,1,5,3,0
+35,Sales,Engineer,Medical,Low,0,2,1,4,2,1,2,3,0
+40,R&D,Director,Other,High,2,4,0,3,3,2,2,3,0
+38,Sales,Engineer,Marketing,Low,21,1,0,3,3,10,4,3,0
+48,IT,Specialist,Medical,Medium,21,2,0,2,2,2,1,3,0
+37,Sales,Specialist,Technical Degree,Medium,3,3,1,4,4,6,3,3,0
+32,Marketing,Specialist,Medical,High,0,0,0,2,2,19,2,3,0
+37,IT,Analyst,Other,High,1,0,1,1,4,10,3,3,0
+40,Sales,Director,Life Sciences,High,3,8,0,4,4,4,3,3,0
+36,Sales,Specialist,Life Sciences,High,20,3,0,2,4,4,2,3,0
+36,IT,Manager,Marketing,Low,1,2,1,2,3,5,3,3,0
+29,Finance,Manager,Life Sciences,Low,10,3,0,3,2,1,2,3,0
+30,Finance,Executive,Medical,High,0,0,0,4,2,9,2,3,0
+23,IT,Executive,Other,Medium,27,2,0,1,1,4,4,4,0
+51,Sales,Director,Marketing,Medium,3,2,0,1,3,17,3,3,0
+24,R&D,Executive,Medical,Low,10,2,0,4,1,12,4,4,0
+29,Sales,Executive,Life Sciences,Medium,2,1,0,4,1,8,6,3,0
+29,IT,Manager,Technical Degree,Low,6,0,1,2,4,4,3,3,0
+44,HR,Executive,Medical,High,1,0,0,3,3,2,3,3,0
+33,R&D,Manager,Technical Degree,Low,1,9,1,3,1,13,0,3,0
+47,Sales,Specialist,Technical Degree,Medium,19,1,0,3,2,5,5,3,0
+29,R&D,Specialist,Marketing,Low,17,1,0,4,1,2,2,3,0
+38,R&D,Director,Other,High,15,0,0,3,3,1,1,3,0
+28,Finance,Analyst,Life Sciences,Medium,6,0,0,2,2,1,4,3,0
+55,HR,Executive,Life Sciences,Very High,11,3,0,4,2,13,4,3,0
+25,IT,Specialist,Medical,Very High,0,2,1,4,2,2,3,3,0
+38,R&D,Specialist,Life Sciences,Medium,2,2,0,3,4,6,4,3,0
+41,Sales,Director,Marketing,Very High,2,0,0,1,2,5,1,3,0
+39,Finance,Engineer,Life Sciences,Very High,7,4,0,1,4,7,4,3,0
+34,Finance,Engineer,Medical,High,3,0,0,2,4,18,1,3,0
+34,HR,Director,Life Sciences,High,1,0,1,3,1,18,5,3,0
+36,IT,Manager,Other,Low,6,1,0,3,1,5,0,3,0
+34,R&D,Analyst,Technical Degree,Medium,11,1,0,4,2,1,2,3,0
+44,R&D,Director,Technical Degree,Low,3,0,0,4,3,5,2,3,0
+55,R&D,Engineer,Technical Degree,Low,0,3,0,3,2,8,1,3,0
+30,Sales,Analyst,Other,Very High,1,3,0,4,1,7,4,3,0
+23,Sales,Specialist,Marketing,Medium,1,5,0,3,2,9,1,3,0
+35,Sales,Director,Medical,High,2,1,0,2,1,1,4,3,0
+59,HR,Manager,Other,High,7,0,0,4,2,9,2,3,0
+28,R&D,Analyst,Medical,High,6,0,0,3,3,1,1,3,0
+50,R&D,Engineer,Marketing,Very High,8,11,1,4,2,12,1,3,0
+51,Marketing,Specialist,Other,Low,3,2,1,2,3,3,3,3,0
+31,Sales,Director,Life Sciences,Low,12,3,0,4,3,11,2,4,0
+41,R&D,Executive,Marketing,Medium,1,0,0,3,2,1,0,3,0
+50,Finance,Specialist,Technical Degree,Low,4,2,0,4,3,4,3,3,0
+32,Sales,Engineer,Other,Low,11,0,0,4,3,10,1,4,0
+34,Sales,Director,Marketing,Medium,1,2,1,3,1,2,0,3,1
+30,Sales,Engineer,Marketing,High,0,7,0,1,1,14,6,4,0
+26,Sales,Executive,Other,Medium,15,10,1,4,3,8,2,3,0
+30,Marketing,Specialist,Technical Degree,Medium,2,2,1,4,4,7,5,3,0
+24,IT,Analyst,Technical Degree,High,8,1,0,2,2,3,2,3,0
+36,HR,Analyst,Marketing,Low,0,8,0,1,3,5,4,3,0
+29,IT,Specialist,Medical,Low,8,3,0,2,2,8,1,3,0
+38,IT,Analyst,Marketing,High,2,0,0,3,1,5,3,3,0
+21,Sales,Director,Other,High,0,1,0,3,2,10,1,3,0
+38,IT,Specialist,Other,High,6,0,0,2,3,5,0,3,0
+43,R&D,Specialist,Other,Low,1,1,1,4,3,2,2,3,0
+18,IT,Engineer,Technical Degree,High,3,1,0,1,3,2,1,3,0
+39,IT,Manager,Life Sciences,High,0,2,0,2,3,1,1,4,0
+47,R&D,Engineer,Other,Medium,1,1,0,2,4,3,3,3,0
+25,Sales,Analyst,Other,High,2,0,0,3,4,12,1,3,0
+51,Sales,Manager,Medical,High,0,2,0,4,4,14,3,3,0
+39,R&D,Specialist,Medical,Medium,16,5,1,1,3,2,1,3,0
+29,IT,Analyst,Marketing,Medium,0,3,0,2,4,28,4,3,0
+35,IT,Executive,Marketing,Very High,4,1,0,1,2,6,3,3,0
+41,Sales,Analyst,Marketing,High,0,8,0,1,3,22,5,3,0
+36,R&D,Manager,Other,Medium,2,7,0,2,1,11,5,3,0
+40,R&D,Manager,Medical,High,18,0,1,1,3,11,1,3,0
+27,Sales,Specialist,Marketing,Medium,1,0,0,3,2,1,3,3,0
+37,Sales,Director,Medical,Low,23,4,1,4,4,2,2,3,0
+23,R&D,Executive,Other,Medium,1,5,0,4,3,1,2,3,0
+34,Marketing,Specialist,Other,Very High,9,10,0,4,4,11,5,4,0
+27,R&D,Executive,Marketing,Very High,5,6,0,3,3,3,5,4,0
+29,R&D,Executive,Other,Medium,15,2,0,3,2,13,2,3,0
+47,Finance,Specialist,Other,Medium,5,2,0,3,3,3,0,3,0
+45,R&D,Analyst,Medical,Low,5,0,1,4,4,15,4,4,0
+41,Marketing,Engineer,Life Sciences,Very High,1,0,0,1,4,1,3,3,0
+26,Marketing,Executive,Technical Degree,Very High,1,1,0,3,2,1,5,3,0
+33,Sales,Manager,Marketing,High,17,2,0,2,3,3,0,3,0
+46,R&D,Specialist,Life Sciences,High,2,2,0,3,1,4,1,4,0
+37,R&D,Director,Marketing,High,3,4,0,2,3,3,2,3,0
+56,Sales,Analyst,Life Sciences,Medium,9,0,0,4,2,12,1,3,0
+39,Sales,Executive,Other,Low,2,2,0,2,1,1,4,3,0
+37,HR,Director,Marketing,Medium,21,0,0,3,2,3,1,3,0
+33,R&D,Analyst,Life Sciences,High,9,1,0,3,3,16,4,3,0
+37,Sales,Specialist,Technical Degree,High,6,4,0,1,1,1,0,3,0
+34,Sales,Director,Other,Medium,14,3,0,4,2,25,0,3,0
+42,Marketing,Manager,Marketing,Very High,0,14,0,2,4,30,3,3,0
+44,Sales,Executive,Marketing,Low,2,0,1,4,1,1,4,3,0
+28,Sales,Executive,Life Sciences,Medium,4,2,0,3,1,3,4,3,0
+24,R&D,Director,Marketing,High,1,1,0,1,2,4,3,3,1
+19,Marketing,Analyst,Other,High,9,1,0,3,4,13,1,3,0
+40,Sales,Specialist,Medical,High,17,5,0,3,1,8,2,3,0
+26,Finance,Engineer,Life Sciences,Medium,3,3,1,3,2,9,1,3,0
+18,Finance,Executive,Technical Degree,Low,2,6,0,2,1,12,3,3,0
+39,Sales,Manager,Marketing,High,22,0,1,3,1,1,3,4,0
+58,Finance,Executive,Other,Medium,4,6,1,4,1,16,3,3,0
+35,R&D,Executive,Marketing,Low,4,0,0,4,4,11,0,3,0
+43,HR,Engineer,Technical Degree,High,3,6,0,1,3,7,1,3,0
+36,HR,Engineer,Other,Medium,16,1,0,4,3,19,0,3,0
+35,R&D,Specialist,Technical Degree,High,5,1,0,3,4,10,2,4,0
+44,Sales,Executive,Other,High,10,2,0,3,4,2,4,3,0
+33,IT,Executive,Medical,Low,11,8,0,4,2,5,2,3,0
+38,R&D,Analyst,Other,Low,2,0,0,1,1,6,3,4,0
+38,Sales,Analyst,Technical Degree,High,3,1,0,1,4,1,4,3,0
+29,Sales,Director,Life Sciences,High,13,5,0,4,2,27,2,3,0
+44,HR,Director,Medical,High,3,1,1,2,3,1,3,3,0
+34,Finance,Manager,Marketing,High,11,0,0,2,3,10,3,3,0
+29,Sales,Manager,Medical,High,19,1,1,2,3,6,3,4,0
+40,R&D,Analyst,Medical,Very High,6,1,0,2,3,1,1,3,0
+27,Sales,Director,Marketing,Medium,9,7,0,4,2,23,2,4,0
+36,HR,Manager,Other,Medium,11,4,0,1,1,17,1,4,0
+35,Sales,Executive,Medical,Medium,13,2,0,3,2,6,0,3,0
+45,Finance,Director,Medical,Low,3,13,0,3,1,2,2,3,0
+40,R&D,Engineer,Life Sciences,Medium,0,1,0,4,3,1,1,3,0
+35,Marketing,Director,Life Sciences,Medium,3,0,1,3,4,4,7,3,0
+43,Sales,Executive,Technical Degree,Very High,7,0,0,2,4,2,1,3,0
+48,R&D,Analyst,Marketing,Medium,4,1,0,1,4,6,2,3,0
+41,Sales,Specialist,Other,Medium,9,0,1,4,1,30,2,3,0
+36,Marketing,Specialist,Other,Medium,3,8,0,1,3,7,5,4,0
+24,IT,Analyst,Technical Degree,Low,7,4,0,4,2,19,2,3,0
+26,Sales,Executive,Other,Low,1,0,0,4,4,9,2,3,0
+33,Finance,Manager,Other,Medium,9,2,1,4,1,5,0,4,0
+30,IT,Director,Life Sciences,Low,5,3,0,4,4,17,1,3,0
+34,HR,Director,Other,High,1,8,0,1,2,5,0,3,0
+36,R&D,Manager,Other,Very High,2,6,0,3,3,18,4,3,0
+40,Sales,Specialist,Technical Degree,Very High,9,2,1,4,2,3,1,3,0
+35,Sales,Analyst,Technical Degree,High,4,4,0,2,3,1,4,3,0
+40,IT,Analyst,Medical,Low,1,2,1,4,3,17,3,3,0
+36,Marketing,Engineer,Other,High,23,2,0,1,3,7,2,3,0
+18,HR,Specialist,Other,Very High,8,0,1,4,4,19,2,4,0
+27,R&D,Analyst,Other,Low,22,0,0,2,2,25,3,3,1
+34,R&D,Engineer,Life Sciences,High,3,2,0,1,4,1,3,3,0
+25,Finance,Manager,Other,Medium,4,0,1,4,2,6,2,3,0
+41,IT,Specialist,Life Sciences,High,15,0,0,2,1,4,3,3,0
+49,IT,Specialist,Medical,Very High,5,3,0,1,1,8,3,3,0
+46,IT,Analyst,Marketing,Low,8,0,0,4,2,14,5,4,0
+34,HR,Analyst,Other,Very High,2,2,0,2,2,2,0,3,0
+49,Sales,Executive,Technical Degree,High,4,2,0,1,2,7,1,3,0
+37,Sales,Manager,Technical Degree,Very High,0,10,0,4,2,11,3,3,0
+32,IT,Manager,Other,Medium,1,1,0,1,3,1,3,3,0
+30,HR,Director,Life Sciences,High,0,0,0,2,4,15,1,3,0
+33,Sales,Engineer,Technical Degree,Low,0,2,0,4,3,8,0,3,0
+32,Sales,Engineer,Technical Degree,Medium,26,5,0,4,4,26,1,3,0
+37,Finance,Executive,Medical,Low,1,15,0,4,4,3,3,3,0
+37,Sales,Director,Medical,Very High,7,1,0,2,4,1,1,3,0
+36,Sales,Manager,Medical,High,12,1,0,3,3,6,4,3,0
+39,R&D,Engineer,Technical Degree,High,5,7,1,4,2,1,1,3,0
+46,Finance,Manager,Technical Degree,Very High,1,0,0,2,3,30,1,4,0
+44,Finance,Manager,Other,Low,9,2,1,1,3,1,2,3,0
+22,Sales,Director,Other,Medium,6,1,1,1,4,12,3,3,0
+18,Finance,Engineer,Life Sciences,Low,9,0,1,2,1,6,3,3,1
+44,Sales,Analyst,Technical Degree,Low,10,1,0,3,1,4,1,3,0
+23,R&D,Analyst,Other,Low,25,0,1,2,3,1,3,3,0
+33,Finance,Director,Other,Medium,5,3,1,1,4,8,2,3,0
+25,HR,Engineer,Medical,Medium,2,8,0,1,3,7,3,3,0
+19,IT,Executive,Medical,Low,7,0,0,4,3,2,3,3,0
+40,Finance,Specialist,Medical,Low,0,5,0,3,2,21,3,4,0
+42,HR,Director,Marketing,Low,15,0,0,2,4,3,3,3,0
+30,Sales,Manager,Other,Very High,0,2,0,1,1,5,5,3,0
+18,R&D,Director,Medical,High,2,0,0,1,1,7,5,3,0
+31,Sales,Specialist,Medical,Very High,11,8,0,1,1,1,4,4,0
+39,Sales,Director,Technical Degree,Medium,6,4,0,2,3,24,1,3,0
+22,Marketing,Engineer,Medical,Medium,3,3,0,2,4,4,4,3,0
+37,R&D,Manager,Technical Degree,High,4,5,0,3,2,1,2,4,0
+35,IT,Specialist,Life Sciences,Medium,13,3,1,4,1,4,1,3,0
+41,HR,Analyst,Medical,Medium,2,10,0,4,4,8,2,3,0
+37,IT,Executive,Technical Degree,Low,14,3,0,4,1,6,2,3,0
+27,R&D,Director,Medical,Low,0,7,0,1,2,10,7,4,0
+46,HR,Director,Life Sciences,Medium,10,2,0,4,4,1,4,4,0
+34,R&D,Specialist,Medical,Medium,13,0,1,1,3,3,2,4,0
+35,Sales,Executive,Technical Degree,High,1,2,1,3,3,15,3,3,0
+27,Finance,Director,Life Sciences,Low,3,0,0,1,1,1,3,4,0
+32,Sales,Analyst,Life Sciences,Low,1,2,1,3,1,17,5,3,1
+28,Sales,Specialist,Life Sciences,High,8,1,0,3,4,1,4,3,0
+34,HR,Engineer,Marketing,Low,5,2,0,4,2,16,1,3,0
+51,Sales,Manager,Technical Degree,Medium,7,0,0,4,1,4,2,3,0
+23,Marketing,Analyst,Marketing,High,1,0,1,1,4,8,2,3,0
+21,Marketing,Executive,Life Sciences,Low,1,2,0,2,2,1,3,3,0
+49,Marketing,Executive,Marketing,Low,0,9,0,4,1,1,3,4,0
+34,R&D,Analyst,Medical,Medium,2,1,1,4,1,2,6,3,0
+29,Sales,Engineer,Marketing,Medium,5,1,0,2,4,1,0,3,0
+45,Marketing,Director,Other,Medium,13,3,0,2,1,3,2,4,0
+30,R&D,Engineer,Life Sciences,High,7,2,1,4,3,6,2,3,0
+52,Marketing,Director,Life Sciences,Low,4,1,0,2,2,7,2,3,0
+42,Marketing,Director,Technical Degree,Medium,21,1,0,1,2,14,5,3,0
+31,IT,Executive,Medical,Medium,8,0,0,3,3,9,0,3,0
+55,Sales,Director,Technical Degree,Low,18,10,0,3,4,8,2,3,0
+30,R&D,Analyst,Marketing,High,5,0,0,4,3,4,1,3,0
+42,IT,Director,Other,Medium,2,1,0,4,3,5,4,4,1
+38,R&D,Analyst,Other,Medium,0,0,0,1,2,4,1,3,0
+47,Sales,Manager,Other,Low,9,0,0,2,4,16,2,3,0
+50,HR,Executive,Other,Medium,0,4,1,4,1,2,1,3,0
+36,Marketing,Engineer,Medical,Medium,2,0,1,3,3,1,4,3,0
+29,Finance,Specialist,Marketing,High,5,0,0,1,3,9,1,3,0
+40,HR,Engineer,Other,Low,5,1,0,1,4,2,2,4,0
+29,Sales,Engineer,Life Sciences,Medium,6,0,1,2,3,19,4,3,0
+54,HR,Specialist,Marketing,Medium,1,0,0,4,4,17,3,3,0
+37,Marketing,Executive,Medical,High,3,4,0,4,1,1,6,4,0
+32,Sales,Director,Other,Medium,6,4,1,1,4,1,4,3,1
+37,R&D,Manager,Medical,High,24,7,1,3,1,6,0,3,0
+23,IT,Engineer,Other,High,9,5,1,4,4,8,1,3,1
+27,Finance,Director,Life Sciences,High,17,3,0,3,3,2,1,3,0
+46,Finance,Engineer,Marketing,Medium,10,0,0,1,1,11,2,3,0
+30,Finance,Executive,Life Sciences,Medium,6,4,0,4,3,8,0,3,0
+26,R&D,Executive,Other,High,1,5,0,3,1,3,5,3,0
+40,Sales,Analyst,Technical Degree,Very High,7,4,0,1,4,1,5,3,0
+46,IT,Executive,Marketing,Very High,6,2,0,3,4,12,6,4,0
+42,IT,Executive,Medical,Medium,6,0,1,4,4,2,0,4,0
+44,IT,Engineer,Other,Low,4,5,1,2,2,16,2,3,0
+29,Marketing,Manager,Life Sciences,Medium,5,3,0,3,2,4,3,3,0
+23,R&D,Engineer,Technical Degree,High,2,11,1,2,1,7,2,3,0
+49,R&D,Director,Other,Medium,5,0,1,4,2,18,5,3,0
+33,IT,Executive,Medical,Medium,1,0,0,2,4,17,3,4,0
+33,HR,Analyst,Life Sciences,High,11,0,0,1,2,4,5,4,0
+47,Finance,Manager,Marketing,Medium,1,4,0,2,2,2,2,4,0
+41,IT,Analyst,Technical Degree,High,0,0,0,3,3,13,1,3,0
+40,IT,Specialist,Other,Medium,4,0,0,3,1,5,4,4,0
+55,R&D,Analyst,Other,Medium,7,15,0,2,1,1,1,4,0
+30,R&D,Analyst,Other,Medium,4,0,0,1,1,21,3,3,0
+44,Sales,Director,Other,High,2,5,0,4,2,1,0,3,0
+36,HR,Executive,Life Sciences,Low,5,1,1,2,4,1,2,3,0
+38,Sales,Director,Marketing,Low,2,5,0,3,3,1,1,3,0
+49,R&D,Executive,Medical,Very High,18,2,1,3,1,8,6,4,0
+40,R&D,Director,Technical Degree,Low,17,6,0,2,2,9,2,3,1
+40,Sales,Executive,Other,Medium,4,7,0,2,4,3,3,3,0
+45,HR,Executive,Other,Medium,2,0,1,2,3,3,3,3,1
+32,Sales,Executive,Marketing,Medium,9,0,0,4,3,3,0,3,0
+28,Sales,Analyst,Marketing,High,0,0,0,3,1,10,0,4,0
+26,IT,Specialist,Life Sciences,Low,4,3,1,3,1,1,1,3,0
+18,R&D,Executive,Life Sciences,Medium,2,6,0,3,4,23,0,3,0
+54,Sales,Specialist,Life Sciences,Medium,17,1,0,4,2,2,2,3,0
+26,R&D,Specialist,Technical Degree,High,0,2,0,1,4,30,2,3,0
+34,Finance,Engineer,Life Sciences,Low,5,0,1,3,1,1,5,3,0
+33,Sales,Engineer,Other,Medium,9,4,0,3,4,13,1,4,0
+38,HR,Manager,Life Sciences,Low,4,10,0,1,2,2,3,3,0
+43,Sales,Director,Technical Degree,Medium,0,0,0,4,3,1,1,3,0
+43,Sales,Engineer,Life Sciences,Low,25,2,0,1,3,18,5,3,0
+30,R&D,Executive,Life Sciences,Low,5,0,1,1,3,17,0,3,0
+34,R&D,Specialist,Other,High,6,2,0,1,3,4,2,4,1
+38,HR,Director,Other,Medium,1,2,0,1,1,10,1,3,0
+33,Finance,Manager,Other,Very High,4,0,0,4,1,7,2,3,0
+50,Marketing,Engineer,Life Sciences,Very High,3,1,1,4,2,17,2,3,0
+40,R&D,Analyst,Other,Medium,0,1,0,1,2,3,1,3,0
+42,R&D,Director,Marketing,Low,0,2,1,2,2,6,1,3,0
+41,IT,Manager,Medical,Medium,12,2,1,2,2,5,4,3,0
+46,Sales,Executive,Medical,High,1,0,0,2,4,3,4,3,0
+37,R&D,Director,Other,Medium,1,4,0,2,2,19,2,4,0
+24,Sales,Specialist,Technical Degree,Low,4,3,0,3,3,1,0,3,0
+39,Sales,Executive,Other,Medium,10,1,1,4,3,1,1,3,0
+30,Marketing,Executive,Other,High,0,0,0,4,3,7,6,4,0
+31,IT,Director,Life Sciences,High,6,4,0,1,4,9,1,4,0
+41,Finance,Analyst,Technical Degree,Low,0,9,1,3,2,1,5,3,1
+47,R&D,Analyst,Other,High,0,0,0,1,3,4,1,3,0
+36,Sales,Director,Marketing,Low,0,1,0,1,3,26,5,3,0
+38,Sales,Director,Medical,Low,12,0,0,4,3,2,3,3,0
+51,Sales,Director,Marketing,High,0,2,0,3,3,9,1,3,0
+38,R&D,Specialist,Marketing,Low,0,0,1,2,1,12,1,3,0
+59,Finance,Engineer,Marketing,Medium,4,1,0,4,2,5,3,3,0
+41,Finance,Executive,Technical Degree,Low,13,3,0,3,2,24,5,3,0
+20,Sales,Director,Technical Degree,High,2,2,1,3,4,12,2,3,0
+42,Marketing,Engineer,Technical Degree,High,3,1,0,4,1,5,1,3,1
+39,Finance,Specialist,Medical,High,0,1,1,4,4,7,0,3,0
+47,HR,Executive,Life Sciences,High,4,2,1,1,3,10,2,3,0
+42,HR,Engineer,Other,Low,6,0,0,1,4,8,6,3,0
+34,R&D,Executive,Other,Medium,5,0,0,1,3,18,1,3,0
+24,Sales,Analyst,Life Sciences,Medium,2,6,0,2,3,3,4,3,0
+34,R&D,Director,Other,Low,2,0,0,4,2,3,4,3,0
+28,Finance,Analyst,Marketing,Medium,0,3,0,3,2,2,1,3,0
+30,Sales,Manager,Medical,Very High,3,7,0,4,2,1,1,3,0
+41,Sales,Specialist,Other,Low,0,0,0,3,2,1,1,3,0
+51,Sales,Director,Medical,Medium,10,1,1,2,2,18,2,3,0
+39,Sales,Engineer,Life Sciences,Low,23,2,0,4,1,10,4,3,0
+25,IT,Executive,Other,Low,24,6,0,3,2,9,4,3,0
+40,Finance,Manager,Medical,Very High,14,8,0,3,4,8,2,3,0
+46,R&D,Specialist,Marketing,Medium,6,4,1,1,3,17,3,3,0
+30,Sales,Specialist,Marketing,Medium,8,0,0,2,2,5,2,3,0
+34,R&D,Specialist,Life Sciences,High,2,3,1,4,1,18,2,3,0
+36,R&D,Engineer,Technical Degree,Low,6,1,0,1,4,4,4,3,0
+28,Sales,Director,Other,Medium,4,1,0,2,4,23,1,3,0
+41,R&D,Analyst,Marketing,Medium,4,0,0,1,3,10,1,3,0
+34,R&D,Manager,Marketing,Medium,9,0,0,4,4,2,1,3,0
+39,HR,Engineer,Life Sciences,Very High,2,4,0,3,4,7,3,3,0
+28,HR,Executive,Marketing,High,2,1,0,4,4,6,2,3,0
+32,Sales,Engineer,Other,Medium,18,1,0,2,4,1,6,3,0
+42,R&D,Executive,Life Sciences,High,0,1,1,4,1,8,2,3,0
+32,HR,Executive,Medical,Low,4,5,0,2,3,3,2,3,0
+51,R&D,Specialist,Life Sciences,Low,17,4,1,1,2,1,3,3,0
+32,IT,Engineer,Other,Low,6,0,0,2,4,26,3,3,0
+38,Finance,Analyst,Other,Medium,5,0,0,3,1,9,1,3,0
+44,Sales,Executive,Medical,Medium,2,0,0,3,3,18,2,3,0
+23,Sales,Specialist,Life Sciences,High,2,7,0,3,2,10,2,3,0
+20,HR,Analyst,Other,Very High,13,2,0,1,3,3,5,3,0
+22,Sales,Engineer,Other,Medium,5,2,0,2,1,6,3,3,0
+47,HR,Analyst,Medical,Medium,5,2,0,1,1,10,3,3,0
+31,Marketing,Engineer,Technical Degree,Low,0,1,1,4,1,29,2,3,0
+59,HR,Executive,Life Sciences,Low,0,4,0,4,4,2,4,3,0
+30,R&D,Manager,Other,Medium,23,2,1,4,1,18,0,3,0
+37,HR,Manager,Marketing,Medium,3,0,0,4,2,23,1,4,0
+49,R&D,Director,Medical,High,6,0,0,3,4,9,3,3,0
+54,R&D,Director,Technical Degree,Low,0,2,0,2,3,24,2,3,1
+54,Marketing,Executive,Technical Degree,Low,8,8,0,3,2,4,2,3,0
+46,R&D,Analyst,Medical,Medium,18,1,0,2,4,27,4,4,0
+45,Marketing,Engineer,Technical Degree,Low,6,6,0,2,1,10,0,4,0
+41,Marketing,Manager,Other,Low,0,4,0,1,3,1,6,3,0
+43,Sales,Engineer,Technical Degree,High,6,0,0,4,1,21,1,3,0
+31,Sales,Executive,Life Sciences,Low,10,0,0,2,2,5,3,3,0
+28,Sales,Analyst,Marketing,High,3,0,0,4,2,5,2,3,0
+35,Sales,Engineer,Other,Medium,14,3,0,4,4,7,1,3,0
+34,Sales,Analyst,Medical,Low,7,0,1,4,2,1,1,4,0
+31,Finance,Manager,Marketing,Medium,16,1,1,3,3,5,1,3,0
+42,Sales,Engineer,Other,High,6,2,0,4,4,16,2,3,0
+44,R&D,Specialist,Marketing,Medium,0,3,1,2,3,1,0,3,0
+36,IT,Manager,Technical Degree,High,2,0,1,3,1,2,0,3,0
+49,Sales,Analyst,Medical,Low,1,1,0,4,3,1,4,3,0
+25,IT,Executive,Medical,High,16,1,0,1,3,4,3,3,0
+34,Sales,Specialist,Life Sciences,Low,10,2,1,4,2,11,2,3,0
+29,Sales,Director,Technical Degree,High,7,5,0,4,1,14,0,3,0
+19,Finance,Engineer,Life Sciences,Medium,2,0,1,3,2,26,2,3,0
+35,HR,Director,Life Sciences,Very High,1,4,0,2,1,8,0,3,0
+34,IT,Manager,Technical Degree,Medium,9,3,0,4,1,2,6,3,0
+49,Finance,Engineer,Other,Low,4,2,0,3,3,23,4,3,0
+41,IT,Engineer,Life Sciences,Low,1,3,0,3,2,13,1,3,0
+26,Sales,Specialist,Marketing,High,6,1,1,2,3,7,3,3,0
+52,Sales,Specialist,Other,Medium,0,0,1,3,3,10,5,4,0
+46,Finance,Specialist,Technical Degree,High,2,3,0,2,3,23,5,4,0
+41,IT,Specialist,Medical,Low,4,2,0,1,1,11,3,3,0
+33,Marketing,Executive,Other,Medium,1,3,1,4,2,4,3,3,0
+27,R&D,Analyst,Life Sciences,Low,29,1,0,3,2,11,1,3,0
+32,R&D,Specialist,Marketing,Very High,1,7,0,1,3,1,2,4,0
+45,IT,Manager,Technical Degree,High,0,2,0,3,1,4,2,3,0
+52,R&D,Engineer,Medical,Very High,1,0,1,3,2,4,5,3,0
+49,Marketing,Director,Marketing,Medium,10,1,1,1,4,1,1,3,0
+31,IT,Specialist,Medical,High,3,4,0,3,2,1,2,3,0
+25,R&D,Manager,Technical Degree,High,5,4,0,3,3,1,1,3,0
+37,Finance,Executive,Other,Medium,0,2,1,1,4,9,1,3,0
+20,Finance,Manager,Life Sciences,High,0,6,0,3,1,14,3,3,0
+38,Sales,Director,Technical Degree,Very High,4,0,0,2,4,30,1,4,0
+34,Marketing,Director,Marketing,Very High,11,1,0,3,4,3,4,3,0
+31,R&D,Manager,Other,High,15,6,1,4,3,8,2,4,0
+21,IT,Executive,Medical,Medium,0,6,0,3,2,24,3,3,0
+40,R&D,Director,Other,Medium,5,3,0,4,1,1,2,3,0
+31,IT,Executive,Other,Very High,17,5,0,4,4,11,3,4,0
+25,R&D,Engineer,Marketing,Low,3,0,0,3,3,12,0,4,0
+18,Sales,Specialist,Life Sciences,High,12,6,0,1,2,1,2,3,0
+35,Marketing,Director,Other,High,1,1,0,2,4,17,3,3,0
+51,Sales,Manager,Other,High,19,0,0,2,3,15,3,3,0
+50,R&D,Analyst,Life Sciences,Very High,9,0,0,3,3,1,3,3,0
+31,Marketing,Analyst,Life Sciences,Medium,19,1,0,1,3,1,2,3,0
+30,Marketing,Engineer,Medical,Medium,7,0,0,1,1,1,2,3,0
+40,HR,Analyst,Medical,Low,3,1,1,2,2,3,4,3,0
+27,HR,Engineer,Life Sciences,Medium,19,0,1,1,4,6,3,3,0
+38,R&D,Specialist,Technical Degree,Medium,2,1,0,3,2,6,2,3,0
+42,Sales,Engineer,Life Sciences,Medium,2,2,1,3,2,2,5,3,0
+47,R&D,Executive,Medical,High,8,1,0,1,4,21,3,3,0
+35,Finance,Executive,Marketing,Very High,10,1,1,3,2,4,2,3,0
+34,Finance,Executive,Marketing,Low,18,4,0,4,1,1,3,3,0
+28,IT,Director,Other,Medium,1,6,0,2,4,3,2,3,0
+28,IT,Executive,Marketing,Very High,11,4,0,3,4,6,1,3,0
+33,Sales,Executive,Medical,Low,9,1,0,1,3,4,1,3,0
+39,R&D,Executive,Marketing,Low,0,4,1,2,2,2,3,3,0
+44,Sales,Executive,Technical Degree,Low,3,0,0,3,4,1,2,3,0
+28,R&D,Director,Life Sciences,Medium,2,0,0,2,4,15,3,3,0
+49,R&D,Executive,Life Sciences,Low,2,1,0,1,1,30,4,3,0
+33,IT,Executive,Medical,Very High,28,4,0,4,3,3,3,3,0
+35,R&D,Specialist,Other,Medium,7,0,0,4,4,4,1,4,0
+29,Sales,Director,Life Sciences,Medium,8,0,0,3,1,8,2,3,0
+18,Sales,Executive,Marketing,Low,26,0,1,4,4,11,2,4,0
+43,Finance,Engineer,Technical Degree,Medium,3,5,0,3,4,4,1,3,0
+42,HR,Specialist,Other,High,11,3,0,2,4,21,4,3,0
+33,Sales,Director,Other,High,3,0,1,3,1,7,2,3,0
+36,Sales,Analyst,Other,High,14,2,0,3,2,5,2,3,0
+40,Finance,Manager,Life Sciences,Medium,1,2,0,3,4,9,2,4,0
+21,Sales,Director,Other,Very High,20,3,0,4,4,27,1,3,0
+31,IT,Specialist,Medical,High,1,0,1,3,2,14,2,3,0
+43,Finance,Executive,Marketing,High,2,5,0,1,4,1,3,3,0
+24,Sales,Specialist,Technical Degree,Low,9,1,1,3,3,3,2,3,1
+38,Sales,Manager,Marketing,Low,3,3,1,2,4,5,1,3,0
+23,Marketing,Manager,Medical,Low,6,0,0,1,3,3,0,3,0
+40,R&D,Director,Medical,High,4,1,0,2,2,10,3,4,0
+35,R&D,Executive,Marketing,Medium,9,1,0,2,1,15,3,3,0
+21,IT,Executive,Life Sciences,Medium,1,2,0,2,2,11,3,3,0
+46,Marketing,Engineer,Medical,Very High,0,0,1,1,4,30,2,3,0
+29,Marketing,Manager,Other,Very High,2,4,1,1,3,2,5,3,0
+28,Finance,Executive,Technical Degree,Very High,4,0,0,4,1,18,4,3,0
+37,R&D,Manager,Technical Degree,Medium,1,3,0,1,4,13,4,4,0
+46,Sales,Engineer,Medical,High,3,4,0,3,1,4,1,3,0
+26,IT,Analyst,Other,Medium,3,2,0,2,1,11,4,3,1
+36,HR,Manager,Marketing,Low,0,4,0,4,4,1,1,4,0
+39,R&D,Engineer,Technical Degree,Low,6,3,0,1,2,14,3,3,0
+42,Marketing,Engineer,Other,Medium,15,1,0,2,4,6,3,3,0
+37,Sales,Engineer,Other,Medium,1,4,0,1,4,3,3,3,0
+32,R&D,Specialist,Life Sciences,High,6,1,0,4,2,9,1,4,0
+28,Sales,Director,Medical,Low,7,2,1,1,3,9,4,3,0
+36,R&D,Executive,Other,High,3,4,1,1,4,2,6,3,0
+26,Sales,Manager,Marketing,Medium,8,1,0,2,1,1,4,3,0
+18,Sales,Director,Technical Degree,Medium,3,1,0,3,4,5,0,3,0
+39,Sales,Specialist,Life Sciences,Medium,4,1,0,1,4,7,2,3,0
+44,HR,Manager,Marketing,Medium,0,5,0,4,1,18,1,3,0
+18,Finance,Director,Technical Degree,Medium,8,7,0,1,2,23,1,3,0
+26,HR,Specialist,Medical,Medium,7,2,1,1,3,6,3,4,0
+41,Marketing,Executive,Marketing,Low,0,3,0,3,3,12,2,3,0
+54,R&D,Engineer,Technical Degree,Low,3,7,0,2,1,5,4,3,0
+36,Sales,Director,Life Sciences,Medium,27,0,0,4,2,12,2,3,0
+29,IT,Director,Technical Degree,Very High,3,0,0,2,4,2,1,3,0
+34,Sales,Manager,Other,Medium,4,3,0,2,4,4,3,4,0
+48,Marketing,Engineer,Life Sciences,High,16,5,1,2,4,9,2,3,0
+30,Sales,Executive,Marketing,High,8,5,0,1,4,1,5,3,0
+28,Marketing,Manager,Medical,Very High,6,1,0,3,4,11,1,3,0
+31,Sales,Analyst,Life Sciences,High,11,0,0,1,1,16,4,3,0
+27,IT,Analyst,Life Sciences,Medium,13,1,1,4,4,4,4,3,1
+37,R&D,Analyst,Life Sciences,High,4,0,0,3,4,5,0,3,0
+50,Marketing,Executive,Technical Degree,Very High,4,1,0,2,2,17,2,3,0
+38,Sales,Analyst,Other,Medium,3,4,1,3,4,13,4,3,1
+33,HR,Director,Medical,Medium,23,0,0,4,3,3,0,3,0
+33,Marketing,Manager,Medical,Low,8,5,0,1,1,3,1,3,0
+21,R&D,Director,Other,High,0,1,0,1,1,10,1,3,0
+43,HR,Analyst,Technical Degree,High,13,2,0,2,1,7,3,3,0
+35,Finance,Manager,Technical Degree,Low,4,0,0,1,3,1,1,3,0
+34,R&D,Director,Other,Medium,0,1,0,1,4,3,1,3,0
+60,HR,Executive,Other,Medium,5,0,0,4,1,20,3,3,0
+38,HR,Engineer,Marketing,Low,3,9,0,3,3,10,3,3,0
+29,Marketing,Director,Technical Degree,Very High,14,4,0,1,2,30,7,3,0
+32,Sales,Specialist,Life Sciences,Low,1,1,0,4,4,13,2,3,0
+46,Sales,Analyst,Medical,Low,12,0,0,4,3,25,2,3,0
+37,Marketing,Specialist,Technical Degree,Medium,5,8,1,2,4,2,2,3,0
+23,IT,Engineer,Other,High,0,1,0,4,2,13,3,4,0
+44,R&D,Executive,Life Sciences,Low,24,0,0,2,3,1,9,3,0
+29,HR,Director,Marketing,High,5,2,0,1,4,9,3,3,0
+52,Sales,Executive,Marketing,Medium,2,8,0,2,3,5,2,3,0
+45,Sales,Engineer,Life Sciences,Low,4,0,0,4,1,3,2,3,0
+31,R&D,Specialist,Life Sciences,Low,13,0,0,3,4,17,1,3,0
+47,R&D,Director,Other,Medium,2,8,0,3,3,17,2,3,0
+36,HR,Analyst,Other,Medium,1,0,0,1,1,1,2,3,0
+43,Sales,Manager,Medical,Very High,0,0,1,1,2,8,1,3,0
+40,Marketing,Executive,Medical,High,2,2,0,3,4,4,3,3,0
+28,Marketing,Engineer,Marketing,Very High,10,5,0,2,4,4,1,3,0
+30,Finance,Director,Life Sciences,Medium,4,1,0,1,2,16,0,3,0
+45,R&D,Specialist,Marketing,Very High,1,15,0,4,1,3,2,3,0
+32,R&D,Analyst,Other,Medium,1,3,0,1,2,25,6,3,0
+32,IT,Specialist,Technical Degree,Medium,2,0,0,2,4,1,2,3,0
+27,Finance,Analyst,Other,Low,19,14,0,1,3,9,1,3,1
+39,Sales,Director,Technical Degree,Low,2,1,1,4,1,10,1,3,0
+54,Marketing,Manager,Life Sciences,High,31,1,1,4,1,2,3,3,0
+26,IT,Manager,Life Sciences,Medium,4,2,0,4,1,3,1,3,0
+36,Marketing,Engineer,Life Sciences,Low,1,1,0,2,2,16,2,3,0
+48,Finance,Engineer,Medical,High,15,0,1,2,2,12,1,3,0
+35,HR,Analyst,Medical,Medium,4,0,0,4,3,3,3,3,0
+40,R&D,Analyst,Technical Degree,Medium,8,1,0,4,3,6,2,3,0
+26,Marketing,Analyst,Marketing,Medium,28,5,0,2,1,1,4,3,0
+39,IT,Analyst,Marketing,High,0,2,0,2,3,2,3,3,0
+34,Sales,Director,Technical Degree,High,0,15,0,2,2,5,2,3,1
+44,Sales,Director,Medical,Medium,8,1,0,3,3,1,4,3,0
+46,R&D,Manager,Other,Medium,2,0,0,2,2,16,2,3,0
+59,IT,Engineer,Technical Degree,Medium,1,0,0,4,3,11,3,4,0
+41,Marketing,Engineer,Marketing,High,0,0,1,3,4,25,4,3,0
+38,Sales,Executive,Technical Degree,Medium,0,1,0,2,2,10,4,3,0
+37,HR,Engineer,Technical Degree,Low,10,4,0,4,4,25,2,3,1
+32,R&D,Engineer,Life Sciences,Low,1,7,0,1,2,7,4,3,0
+39,Marketing,Specialist,Medical,Medium,4,11,0,3,3,8,1,3,0
+33,IT,Specialist,Life Sciences,Medium,6,0,1,4,4,30,3,3,0
+37,IT,Executive,Medical,High,3,6,0,1,3,9,7,3,0
+47,R&D,Analyst,Technical Degree,Low,0,1,0,4,2,1,1,3,0
+26,R&D,Executive,Medical,Medium,10,0,0,2,4,11,1,3,0
+46,Sales,Executive,Marketing,High,0,6,0,2,1,21,2,3,0
+47,Sales,Manager,Life Sciences,High,10,3,0,1,3,14,0,3,0
+34,IT,Director,Technical Degree,Medium,15,0,0,2,2,7,4,3,0
+18,IT,Engineer,Marketing,Medium,3,1,0,4,4,10,3,3,0
+30,Marketing,Manager,Medical,Medium,5,1,0,1,3,30,3,3,0
+47,Marketing,Director,Medical,Very High,4,4,0,4,4,1,1,3,0
+35,HR,Engineer,Marketing,Low,3,1,0,4,3,9,1,4,0
+27,Finance,Executive,Medical,Very High,15,13,1,4,3,2,1,3,0
+31,Marketing,Engineer,Life Sciences,High,15,0,1,2,3,9,8,3,0
+43,IT,Analyst,Other,Medium,2,1,1,2,4,8,0,3,0
+40,Sales,Analyst,Medical,Low,6,1,1,4,4,1,3,4,0
+33,R&D,Executive,Technical Degree,Medium,18,2,0,3,3,2,2,3,0
+32,Sales,Specialist,Medical,Medium,22,1,0,4,1,8,6,3,1
+32,Marketing,Analyst,Technical Degree,Low,4,3,0,4,1,1,4,3,0
+27,HR,Executive,Medical,High,4,6,1,1,1,2,2,3,0
+50,Sales,Manager,Medical,Very High,2,8,0,4,2,16,1,3,0
+33,Finance,Specialist,Technical Degree,Medium,22,4,1,2,1,3,2,4,0
+46,HR,Analyst,Life Sciences,High,1,5,0,1,4,6,2,4,0
+49,R&D,Executive,Other,Low,6,2,1,3,1,25,1,3,1
+44,Sales,Executive,Other,Medium,2,5,0,1,4,2,1,3,0
+32,Finance,Manager,Life Sciences,Low,2,1,0,3,2,4,2,4,0
+39,R&D,Manager,Medical,High,3,1,1,1,4,8,4,3,0
+35,IT,Specialist,Other,Very High,35,1,0,1,4,12,1,3,0
+27,R&D,Director,Life Sciences,High,0,1,1,3,4,20,1,3,0
+38,IT,Analyst,Life Sciences,Low,6,1,0,2,1,22,4,3,1
+25,HR,Executive,Other,Medium,0,9,0,2,3,13,5,3,0
+46,HR,Specialist,Technical Degree,Medium,1,1,0,2,4,2,1,4,0
+31,IT,Specialist,Marketing,Medium,4,0,0,1,1,1,1,3,0
+37,R&D,Manager,Technical Degree,High,5,2,0,4,1,4,3,3,0
+38,Sales,Executive,Medical,High,2,0,0,1,1,1,1,3,0
+33,Sales,Engineer,Technical Degree,High,2,0,0,4,3,11,3,3,0
+41,Finance,Director,Marketing,Medium,0,0,0,4,3,9,0,3,0
+31,HR,Director,Marketing,Medium,2,1,0,2,3,1,1,3,0
+43,Finance,Manager,Life Sciences,Low,23,1,0,4,3,16,4,3,0
+23,Sales,Executive,Medical,Medium,20,4,1,1,2,2,2,3,0
+37,Sales,Specialist,Life Sciences,Medium,2,4,0,1,3,5,1,3,0
+53,Sales,Director,Technical Degree,High,5,1,0,2,3,9,2,3,0
+26,R&D,Specialist,Technical Degree,High,16,1,0,3,3,5,1,3,0
+29,HR,Analyst,Other,Low,0,1,0,1,4,5,0,3,0
+40,R&D,Engineer,Life Sciences,Medium,11,4,0,4,4,1,2,3,0
+37,R&D,Manager,Life Sciences,Low,20,0,1,1,3,4,4,3,0
+39,Marketing,Director,Life Sciences,Low,0,0,1,1,2,13,7,3,1
+40,R&D,Analyst,Life Sciences,High,1,4,0,1,4,22,5,3,0
+41,R&D,Analyst,Marketing,Low,22,1,0,3,1,4,2,3,0
+45,IT,Engineer,Other,Medium,5,0,1,4,4,4,2,3,0
+39,R&D,Manager,Medical,Low,0,0,0,2,1,10,2,3,0
+33,HR,Manager,Medical,High,2,8,0,1,4,25,2,3,0
+42,IT,Specialist,Medical,Medium,4,5,0,4,3,2,3,3,0
+53,Marketing,Manager,Marketing,Low,8,3,0,4,4,5,3,3,0
+34,Sales,Analyst,Other,Medium,9,1,1,2,3,14,5,3,0
+27,Marketing,Specialist,Other,High,35,2,0,1,3,8,7,3,0
+45,R&D,Manager,Marketing,Very High,2,11,0,3,4,1,2,3,0
+34,Sales,Engineer,Life Sciences,Low,5,10,0,4,1,8,3,3,0
+18,R&D,Analyst,Technical Degree,Very High,5,0,1,2,1,1,3,3,0
+43,Marketing,Executive,Life Sciences,Very High,3,4,1,3,4,6,2,3,0
+31,R&D,Engineer,Medical,Very High,1,0,0,4,3,6,0,3,0
+35,R&D,Engineer,Life Sciences,High,26,0,0,1,1,18,1,4,0
+38,HR,Manager,Marketing,High,13,3,0,4,2,5,3,3,0
+37,Sales,Specialist,Medical,Medium,4,1,1,3,3,2,3,4,0
+42,Sales,Specialist,Technical Degree,High,6,8,1,3,4,2,2,3,0
+32,Sales,Analyst,Medical,Medium,1,0,0,1,3,18,3,4,0
+40,Sales,Manager,Life Sciences,High,5,2,0,1,2,1,2,3,0
+33,Sales,Specialist,Other,Medium,8,7,0,2,2,4,4,3,1
+42,Sales,Director,Other,High,5,7,0,1,1,1,4,3,0
+41,HR,Executive,Other,High,32,0,0,2,2,13,1,3,0
+27,Sales,Director,Medical,Low,6,1,0,3,3,5,3,3,0
+45,R&D,Manager,Other,High,3,2,0,3,1,3,5,3,0
+31,IT,Manager,Marketing,Medium,10,0,0,4,2,4,1,4,0
+43,R&D,Specialist,Technical Degree,High,1,10,0,4,1,17,1,3,0
+39,Finance,Engineer,Other,Medium,3,7,0,2,1,7,2,3,1
+52,Sales,Manager,Marketing,Medium,2,0,0,1,4,11,2,3,0
+33,Sales,Engineer,Marketing,Very High,3,0,0,1,1,20,1,4,0
+32,Sales,Analyst,Medical,Medium,10,0,0,4,1,20,6,3,1
+35,Sales,Analyst,Medical,High,4,7,0,3,2,3,1,3,0
+33,Sales,Specialist,Technical Degree,Medium,11,0,0,2,3,27,3,3,0
+43,Sales,Analyst,Technical Degree,Medium,6,1,1,3,3,1,3,3,0
+21,Sales,Director,Life Sciences,Medium,2,1,1,3,2,4,2,4,0
+26,Sales,Director,Technical Degree,Medium,11,2,1,1,3,20,2,3,0
+26,R&D,Director,Medical,Medium,1,0,0,2,1,2,0,3,0
+44,Sales,Specialist,Marketing,Low,1,0,0,3,4,2,3,3,0
+51,R&D,Specialist,Life Sciences,Medium,4,8,0,4,1,3,6,3,0
+35,R&D,Director,Technical Degree,Low,2,7,0,4,1,8,2,3,0
+34,Finance,Engineer,Marketing,Very High,0,4,0,1,4,5,0,3,0
+36,Sales,Director,Medical,Very High,7,0,0,4,2,11,4,3,0
+46,IT,Engineer,Other,Medium,5,1,1,4,1,20,0,3,0
+27,HR,Analyst,Life Sciences,High,4,2,0,3,1,10,1,3,0
+38,Sales,Engineer,Marketing,Medium,23,0,1,4,2,2,4,3,0
+44,IT,Manager,Medical,High,5,7,1,4,1,24,3,4,0
+40,Marketing,Executive,Medical,High,13,3,0,3,1,2,0,4,0
+37,Sales,Manager,Life Sciences,Very High,1,0,1,1,3,1,1,3,0
+45,Sales,Manager,Life Sciences,Medium,5,7,0,1,2,1,6,3,0
+18,IT,Specialist,Technical Degree,High,14,9,1,2,1,7,2,3,0
+42,Finance,Executive,Technical Degree,Medium,6,0,0,4,1,1,4,3,0
+30,Sales,Specialist,Life Sciences,Very High,8,2,1,3,4,1,0,3,0
+19,Sales,Engineer,Life Sciences,Low,3,1,0,2,4,3,3,3,0
+40,R&D,Director,Marketing,High,0,1,1,1,4,2,5,3,0
+48,R&D,Engineer,Technical Degree,High,4,0,0,1,1,8,2,3,0
+34,HR,Executive,Medical,High,3,2,0,3,1,15,5,3,0
+44,R&D,Analyst,Technical Degree,Low,14,9,1,2,4,12,1,3,1
+50,R&D,Engineer,Technical Degree,Very High,1,2,1,2,3,2,3,3,0
+47,Finance,Manager,Life Sciences,Low,23,0,0,3,3,2,1,3,0
+50,Sales,Executive,Life Sciences,High,22,2,0,3,3,30,1,3,0
+42,Sales,Executive,Technical Degree,Low,1,1,0,2,3,1,2,3,0
+36,Finance,Engineer,Other,Medium,2,5,1,1,2,19,5,3,0
+21,IT,Engineer,Other,Medium,15,1,1,4,4,2,1,3,0
+33,R&D,Specialist,Technical Degree,Medium,23,0,1,1,1,26,4,3,1
+28,R&D,Specialist,Other,Low,4,0,0,3,4,3,1,3,0
+55,Sales,Manager,Technical Degree,Low,2,4,0,2,3,5,3,3,0
+34,R&D,Executive,Life Sciences,Medium,5,0,0,2,1,11,2,4,0
+37,R&D,Analyst,Life Sciences,High,8,4,1,4,2,7,1,3,0
+40,Sales,Analyst,Life Sciences,Very High,2,0,0,2,4,3,2,3,0
+36,Sales,Executive,Medical,Low,9,1,1,4,1,7,1,3,0
+51,R&D,Manager,Life Sciences,Medium,0,1,0,1,1,11,1,3,0
+30,Sales,Specialist,Life Sciences,Low,0,8,0,1,3,1,2,4,1
+37,R&D,Specialist,Technical Degree,Low,3,8,0,2,3,1,3,3,0
+29,Sales,Specialist,Other,High,3,0,0,2,4,5,0,3,0
+24,R&D,Analyst,Other,High,2,1,0,3,2,1,1,3,0
+30,Sales,Analyst,Life Sciences,Low,4,0,0,3,1,9,1,3,0
+35,IT,Manager,Life Sciences,Low,2,2,0,2,3,2,5,4,0
+32,HR,Analyst,Life Sciences,Low,1,1,1,2,4,5,1,3,0
+29,Finance,Engineer,Technical Degree,High,2,6,0,1,3,1,1,3,0
+23,IT,Analyst,Technical Degree,Very High,25,7,0,2,4,7,1,4,0
+35,R&D,Specialist,Technical Degree,Low,3,1,0,3,3,1,4,3,0
+22,Sales,Manager,Other,Low,4,2,0,1,2,1,2,3,0
+42,R&D,Executive,Medical,High,6,6,1,4,1,1,3,3,0
+36,HR,Executive,Other,Very High,28,4,0,3,3,27,1,3,0
+22,Finance,Manager,Technical Degree,Medium,1,0,1,3,1,1,1,3,0
+33,R&D,Engineer,Marketing,Low,8,1,0,1,4,11,1,3,1
+29,Sales,Executive,Medical,Low,8,1,0,4,2,1,2,3,0
+38,Sales,Specialist,Life Sciences,Medium,6,0,0,3,1,1,6,4,0
+48,R&D,Executive,Other,Medium,0,0,0,2,3,6,2,3,0
+19,HR,Executive,Medical,Low,7,0,0,3,1,5,8,3,0
+37,HR,Specialist,Marketing,Medium,0,3,1,1,1,27,5,3,0
+34,R&D,Analyst,Medical,Low,6,0,0,1,4,26,3,3,0
+42,Marketing,Engineer,Other,High,9,0,0,1,2,13,5,3,0
+37,HR,Specialist,Technical Degree,Medium,1,0,0,3,2,8,0,4,0
+29,Sales,Specialist,Life Sciences,Low,12,4,0,4,1,5,1,3,0
+33,Sales,Director,Technical Degree,Medium,0,5,0,2,1,3,4,4,0
+28,Sales,Manager,Technical Degree,Medium,12,1,0,1,4,26,1,3,0
+45,Sales,Engineer,Other,Very High,4,1,0,4,1,8,0,3,0
+36,Sales,Analyst,Technical Degree,Medium,1,11,0,2,4,7,1,3,0
+53,Sales,Director,Technical Degree,Medium,1,0,0,1,2,2,2,3,0
+35,Sales,Specialist,Other,High,21,0,1,2,2,1,0,3,0
+29,Sales,Director,Other,Medium,0,1,0,2,4,26,5,3,0
+22,IT,Analyst,Marketing,Very High,1,0,0,4,1,3,3,3,0
+19,Sales,Director,Technical Degree,Medium,2,1,1,2,2,5,4,4,0
+21,R&D,Director,Medical,Medium,6,7,0,1,3,1,1,3,0
+38,R&D,Director,Life Sciences,Low,5,2,0,4,4,16,3,3,0
+40,Marketing,Specialist,Life Sciences,Medium,0,1,0,3,2,1,1,3,0
+21,Sales,Specialist,Other,High,2,8,0,3,2,16,2,3,0
+44,R&D,Manager,Other,High,1,0,0,4,2,1,5,3,0
+31,Marketing,Executive,Marketing,Low,1,0,1,3,3,19,2,3,0
+37,IT,Engineer,Technical Degree,Low,3,2,0,2,3,11,2,3,0
+50,IT,Manager,Other,High,8,2,1,1,3,1,5,3,0
+44,Sales,Analyst,Other,Very High,1,0,0,2,1,7,1,4,0
+33,Sales,Director,Life Sciences,Low,3,1,0,4,4,3,3,4,0
+27,Finance,Specialist,Technical Degree,Medium,3,3,0,1,1,1,2,3,0
+18,Marketing,Director,Marketing,Medium,26,3,1,4,3,17,3,3,1
+29,HR,Specialist,Other,High,21,3,1,4,4,4,4,3,0
+34,HR,Engineer,Other,Low,11,1,0,4,1,4,3,3,0
+27,Sales,Manager,Other,Low,1,0,1,2,1,1,5,3,0
+34,Finance,Manager,Life Sciences,High,0,1,0,1,1,4,1,3,0
+36,Sales,Analyst,Other,Low,2,0,0,1,3,18,1,3,0
+33,R&D,Manager,Other,Medium,2,8,0,1,2,4,1,3,0
+30,R&D,Manager,Life Sciences,Medium,4,1,0,2,4,27,1,3,0
+37,R&D,Executive,Other,Medium,10,1,0,3,3,26,2,3,0
+39,Sales,Engineer,Technical Degree,Medium,13,4,0,2,4,1,3,3,0
+26,Sales,Director,Technical Degree,Medium,13,2,0,2,3,1,4,3,0
+48,HR,Manager,Life Sciences,Low,3,1,0,4,1,17,3,3,0
+35,Sales,Analyst,Technical Degree,Medium,8,5,0,1,1,4,1,3,0
+36,HR,Director,Marketing,High,2,6,1,1,2,1,6,4,0
+42,Sales,Specialist,Other,High,0,3,0,3,2,2,1,3,0
+38,R&D,Manager,Marketing,Low,8,0,0,3,4,8,1,3,1
+44,R&D,Manager,Technical Degree,Low,0,2,0,4,2,14,4,4,0
+38,Sales,Director,Life Sciences,Medium,3,4,0,1,2,1,4,3,0
+30,R&D,Specialist,Life Sciences,Medium,2,0,1,3,4,1,3,4,0
+39,Sales,Executive,Marketing,Medium,8,0,0,3,3,22,2,3,0
+25,Sales,Engineer,Technical Degree,High,10,6,1,1,2,12,2,3,1
+36,Marketing,Executive,Other,Low,2,0,0,2,3,8,3,3,0
+35,R&D,Analyst,Technical Degree,Low,11,4,0,3,1,13,2,3,0
+34,IT,Director,Technical Degree,Medium,2,1,0,1,2,5,2,3,0
+34,Sales,Manager,Life Sciences,High,4,1,0,3,1,12,4,3,0
+19,Finance,Executive,Medical,Low,9,0,0,4,1,4,2,3,0
+31,Finance,Engineer,Other,High,8,5,0,3,3,2,2,3,0
+36,HR,Analyst,Other,Medium,30,1,0,1,4,11,2,3,0
+37,R&D,Executive,Life Sciences,Very High,1,2,0,3,2,4,1,3,0
+26,R&D,Manager,Technical Degree,Very High,7,3,1,4,3,30,3,3,0
+47,R&D,Engineer,Life Sciences,Medium,6,3,0,4,4,3,4,3,0
+28,Marketing,Manager,Technical Degree,Low,17,9,0,3,1,22,4,3,1
+44,IT,Manager,Medical,Medium,1,2,0,3,2,24,2,3,0
+39,Marketing,Analyst,Medical,Low,9,1,0,4,1,2,2,3,0
+30,Sales,Engineer,Marketing,High,5,9,0,4,1,14,3,3,0
+51,Finance,Specialist,Technical Degree,High,2,3,1,2,2,5,3,3,0
+25,Marketing,Manager,Life Sciences,High,4,1,1,2,4,22,8,3,0
+44,Sales,Engineer,Life Sciences,High,2,0,0,4,4,5,2,3,0
+45,Sales,Manager,Life Sciences,Medium,6,5,0,3,2,12,1,3,0
+29,Finance,Executive,Marketing,Low,15,1,0,1,2,5,6,3,0
+48,HR,Executive,Other,High,5,3,0,3,3,2,5,3,0
+33,IT,Engineer,Life Sciences,Medium,6,1,0,3,3,2,4,3,0
+38,Sales,Analyst,Medical,High,5,0,0,2,1,4,3,3,0
+38,IT,Specialist,Life Sciences,Medium,0,2,0,2,2,12,2,3,0
+34,Sales,Executive,Life Sciences,Low,1,0,0,2,4,8,3,3,0
+43,Sales,Analyst,Life Sciences,Very High,4,1,0,4,1,10,2,3,0
+43,Sales,Specialist,Other,Low,2,2,0,4,1,2,2,4,1
+20,IT,Executive,Life Sciences,Very High,1,1,0,3,1,5,6,3,0
+47,Finance,Specialist,Other,Very High,4,4,0,3,1,1,4,3,0
+21,R&D,Director,Other,High,2,5,1,1,4,15,3,3,0
+45,R&D,Manager,Marketing,High,2,4,0,3,1,30,5,4,0
+46,IT,Engineer,Medical,Medium,4,0,1,3,2,4,3,3,0
+26,R&D,Executive,Life Sciences,High,1,0,0,2,3,1,1,3,0
+32,IT,Executive,Life Sciences,Medium,18,2,0,2,4,1,3,3,0
+26,R&D,Manager,Life Sciences,Medium,14,8,0,2,2,9,2,3,0
+34,R&D,Executive,Other,High,8,5,0,2,2,8,1,3,0
+33,R&D,Executive,Technical Degree,Medium,0,5,1,2,2,13,2,3,0
+43,R&D,Director,Medical,Medium,10,1,0,1,3,2,2,3,0
+47,Finance,Executive,Life Sciences,Medium,11,1,0,1,3,12,1,3,0
+48,R&D,Executive,Technical Degree,Medium,10,1,0,1,3,10,2,3,0
+30,Sales,Executive,Technical Degree,High,0,0,1,2,2,3,4,3,0
+34,IT,Analyst,Technical Degree,Low,7,0,0,4,3,7,3,3,0
+20,R&D,Executive,Medical,Very High,12,8,1,2,1,1,1,3,0
+28,R&D,Manager,Technical Degree,High,6,0,1,2,3,5,3,4,0
+44,Marketing,Director,Life Sciences,High,7,0,0,1,4,19,4,3,0
+50,HR,Executive,Life Sciences,Medium,4,0,1,2,2,4,2,3,0
+24,Sales,Specialist,Marketing,High,5,7,1,1,2,16,1,4,1
+30,Marketing,Director,Other,Low,0,2,0,2,1,8,3,3,0
+35,HR,Director,Technical Degree,High,7,3,0,3,3,1,3,3,0
+38,R&D,Specialist,Other,Low,0,7,0,4,3,7,1,3,0
+28,Sales,Manager,Other,Very High,3,1,0,4,4,6,2,4,0
+39,IT,Analyst,Other,Very High,2,2,0,1,1,4,6,3,0
+31,HR,Manager,Other,Medium,5,0,0,3,4,1,2,3,0
+35,R&D,Analyst,Other,Low,1,0,0,4,4,4,0,3,0
+40,IT,Engineer,Life Sciences,High,8,5,0,1,2,1,0,4,0
+36,IT,Specialist,Medical,Medium,11,4,0,2,2,1,6,3,0
+32,Sales,Director,Technical Degree,High,1,1,1,2,3,4,1,4,0
+35,R&D,Director,Technical Degree,Low,0,1,0,3,3,3,2,3,0
+35,Sales,Director,Life Sciences,Low,1,2,0,4,4,23,2,3,0
+32,Finance,Specialist,Life Sciences,Very High,14,0,0,2,3,4,4,3,0
+33,Sales,Specialist,Other,High,5,0,0,1,4,12,2,3,0
+50,HR,Analyst,Medical,High,4,0,1,2,3,6,2,3,0
+41,Finance,Director,Technical Degree,Medium,0,0,0,2,3,10,3,4,0
+33,IT,Manager,Marketing,High,7,4,0,4,2,2,2,3,0
+42,R&D,Analyst,Life Sciences,Medium,14,0,1,4,2,25,6,4,0
+32,IT,Director,Marketing,High,12,0,1,1,2,6,0,3,0
+46,Sales,Specialist,Technical Degree,High,6,2,1,3,2,16,6,3,0
+39,IT,Specialist,Life Sciences,Medium,0,6,1,3,1,4,3,3,0
+35,Sales,Specialist,Technical Degree,Medium,0,0,0,2,2,1,4,3,0
+40,R&D,Director,Life Sciences,Medium,0,0,0,1,1,10,2,3,0
+21,IT,Specialist,Technical Degree,High,2,1,0,3,2,1,1,3,0
+25,Sales,Engineer,Marketing,Low,1,4,0,3,3,5,4,3,0
+25,Sales,Specialist,Medical,High,2,2,1,2,4,1,0,3,0
+37,Finance,Director,Life Sciences,Low,3,5,0,1,3,8,5,3,0
+51,Finance,Analyst,Marketing,High,20,9,0,3,3,30,2,4,1
+56,HR,Specialist,Technical Degree,High,6,4,1,4,1,5,3,3,0
+41,Finance,Executive,Marketing,Low,12,2,0,4,2,15,0,3,0
+40,R&D,Engineer,Life Sciences,Low,8,2,1,2,4,6,2,3,0
+19,Sales,Director,Marketing,Low,0,0,1,2,4,6,2,3,0
+31,R&D,Specialist,Technical Degree,High,9,12,0,2,2,23,1,3,0
+28,Sales,Executive,Other,High,2,1,0,2,1,19,5,4,0
+30,Marketing,Director,Medical,Low,7,0,0,3,1,13,3,3,0
+34,HR,Analyst,Medical,High,2,3,0,1,1,3,2,3,0
+31,R&D,Engineer,Other,Medium,35,1,0,2,4,7,1,3,0
+18,R&D,Specialist,Life Sciences,Medium,2,2,0,2,1,2,4,3,0
+42,Marketing,Analyst,Marketing,Very High,2,2,1,3,1,5,6,3,0
+26,Sales,Director,Marketing,Medium,18,1,0,2,4,5,4,3,1
+38,HR,Executive,Other,Medium,0,5,1,2,4,16,3,3,0
+54,R&D,Director,Other,Low,8,0,0,1,3,20,2,4,0
+27,HR,Director,Technical Degree,Low,9,1,0,4,4,4,2,3,0
+18,Sales,Engineer,Technical Degree,Medium,12,2,1,2,2,1,1,3,0
+33,IT,Specialist,Medical,Low,25,3,0,3,4,17,4,3,0
+45,Marketing,Analyst,Life Sciences,High,25,4,0,1,4,1,0,3,0
+53,HR,Engineer,Life Sciences,Medium,0,1,0,3,1,8,2,3,0
+24,Finance,Executive,Other,Medium,12,3,0,1,3,1,3,3,0
+40,Marketing,Specialist,Medical,Low,7,0,0,1,1,4,3,4,0
+31,Finance,Engineer,Medical,Medium,7,8,0,2,3,30,4,3,0
+35,Sales,Executive,Technical Degree,High,0,1,0,2,1,1,1,3,0
+59,HR,Executive,Marketing,Very High,7,3,1,2,2,4,0,3,0
+22,HR,Analyst,Life Sciences,Low,28,0,1,4,1,3,2,3,0
+38,R&D,Director,Medical,Very High,16,0,0,4,1,21,1,4,0
+40,Finance,Executive,Technical Degree,Medium,4,2,1,3,2,18,1,4,0
+45,Marketing,Executive,Technical Degree,Medium,0,6,0,2,2,2,3,4,0
+36,Marketing,Director,Technical Degree,Medium,3,2,0,4,4,1,1,3,0
+38,R&D,Manager,Marketing,Low,12,7,0,2,1,8,0,3,0
+32,Sales,Executive,Medical,Low,8,1,0,4,2,3,3,3,0
+38,Marketing,Specialist,Other,High,4,2,0,4,2,10,1,3,0
+32,IT,Engineer,Other,Medium,0,0,0,1,4,1,4,3,0
+41,Sales,Director,Technical Degree,Very High,3,4,0,2,3,1,4,4,0
+32,Marketing,Director,Technical Degree,Medium,4,0,1,2,2,10,2,3,0
+39,IT,Director,Marketing,Low,18,6,0,4,2,2,1,4,0
+35,R&D,Specialist,Technical Degree,High,7,7,0,2,1,17,3,4,0
+46,HR,Director,Medical,Medium,2,8,1,4,4,1,6,4,0
+35,R&D,Specialist,Technical Degree,Medium,5,2,0,2,1,2,1,3,0
+20,Sales,Analyst,Technical Degree,High,0,3,0,1,3,30,2,3,0
+47,R&D,Manager,Medical,Very High,25,4,1,2,4,5,2,3,0
+27,IT,Director,Life Sciences,High,3,0,0,1,1,10,2,3,0
+30,Sales,Manager,Other,High,4,2,0,3,2,1,5,3,0
+30,R&D,Director,Technical Degree,High,3,0,0,2,2,8,4,3,0
+48,R&D,Specialist,Medical,Very High,8,2,1,2,4,11,3,3,0
+18,R&D,Engineer,Other,Medium,7,0,0,2,2,3,4,3,1
+60,Marketing,Manager,Marketing,Low,8,0,1,1,1,15,1,3,0
+45,R&D,Manager,Life Sciences,Medium,2,1,0,2,4,8,2,4,0
+38,R&D,Specialist,Technical Degree,Low,2,1,0,2,2,4,3,3,0
+35,Finance,Manager,Life Sciences,High,0,2,1,4,2,7,5,3,0
+38,R&D,Analyst,Technical Degree,High,7,0,0,3,3,7,4,3,0
+40,Sales,Specialist,Technical Degree,Medium,0,2,0,1,3,1,3,3,0
+41,R&D,Manager,Technical Degree,Low,6,0,0,4,4,4,0,3,0
+41,Sales,Manager,Life Sciences,High,14,2,1,1,3,3,3,3,0
+36,Sales,Manager,Marketing,Medium,15,3,0,4,1,4,1,4,0
+34,R&D,Specialist,Medical,High,4,2,0,3,2,12,1,3,0
+34,R&D,Engineer,Medical,Medium,4,4,0,4,2,5,2,3,0
+34,Marketing,Executive,Marketing,Medium,0,1,1,1,2,25,1,3,0
+46,R&D,Director,Marketing,Low,7,4,0,2,4,3,2,3,0
+41,HR,Manager,Technical Degree,Low,12,1,0,2,4,4,4,3,0
+18,HR,Executive,Technical Degree,High,1,1,0,3,3,13,3,3,0
+41,Sales,Executive,Medical,Very High,3,3,0,1,2,7,1,4,0
+37,Finance,Manager,Technical Degree,High,12,0,0,1,2,7,4,3,0
+35,Sales,Manager,Technical Degree,Low,14,3,0,1,2,1,2,3,0
+32,Marketing,Director,Marketing,Medium,1,2,0,3,2,4,4,3,0
+46,Sales,Executive,Life Sciences,High,5,1,1,2,2,2,3,3,0
+44,R&D,Engineer,Other,High,1,0,1,4,1,30,2,3,0
+29,Sales,Executive,Other,Low,0,0,0,3,2,3,2,3,0
+39,Marketing,Engineer,Technical Degree,Low,16,7,1,4,1,19,4,3,0
+27,R&D,Analyst,Technical Degree,High,12,3,0,2,2,10,3,3,0
+23,HR,Engineer,Other,Medium,9,0,1,3,4,3,2,3,0
+30,Sales,Director,Marketing,Medium,0,1,0,2,4,7,0,3,0
+43,Finance,Specialist,Other,Low,12,2,0,4,1,16,1,3,0
+44,Sales,Manager,Other,Medium,4,5,1,1,2,19,1,3,0
+40,IT,Analyst,Other,High,2,0,1,1,4,1,1,3,0
+42,Sales,Executive,Technical Degree,Very High,5,0,0,4,4,3,3,3,0
+40,Sales,Engineer,Technical Degree,Medium,0,6,0,1,2,3,2,3,0
+30,Sales,Analyst,Other,Medium,9,0,0,4,2,1,2,3,0
+39,R&D,Specialist,Technical Degree,Low,6,0,0,3,4,8,1,3,0
+43,HR,Engineer,Other,Medium,1,9,0,3,2,17,3,3,0
+42,Sales,Director,Marketing,Medium,1,2,0,3,3,4,1,3,0
+46,IT,Executive,Technical Degree,High,1,0,1,1,2,12,1,4,0
+42,R&D,Executive,Life Sciences,Medium,0,0,0,2,4,8,1,3,0
+39,R&D,Engineer,Technical Degree,Low,6,0,0,1,4,4,1,3,0
+45,R&D,Specialist,Marketing,Low,12,0,0,1,1,1,3,4,0
+35,R&D,Manager,Marketing,Medium,0,6,0,2,3,11,3,4,0
+28,HR,Manager,Technical Degree,Low,0,1,0,2,4,17,0,3,0
+34,Sales,Executive,Medical,Low,5,3,0,2,3,10,1,3,0
+29,Sales,Specialist,Other,Very High,11,7,1,2,2,1,3,3,0
+29,IT,Executive,Other,Medium,2,1,1,1,4,2,0,3,0
+34,Marketing,Manager,Marketing,Medium,3,0,0,4,1,1,2,3,0
+28,R&D,Executive,Technical Degree,High,6,2,0,3,4,7,3,4,0
+33,Sales,Engineer,Medical,Very High,2,7,0,4,1,12,4,3,0
+18,HR,Director,Life Sciences,Medium,0,4,1,1,3,1,2,3,0
+37,R&D,Engineer,Other,High,9,0,1,2,1,16,2,3,0
+36,Sales,Director,Medical,Medium,6,3,0,3,2,7,2,3,0
+28,Sales,Specialist,Other,Medium,6,2,0,3,2,10,2,3,0
+41,Finance,Manager,Technical Degree,Medium,9,7,1,4,2,30,2,3,0
+44,Finance,Specialist,Other,High,7,0,0,1,4,1,2,3,0
+21,Sales,Specialist,Life Sciences,High,1,2,0,1,2,20,1,3,0
+29,Sales,Manager,Technical Degree,Medium,3,6,1,1,2,1,8,4,0
+29,Sales,Analyst,Marketing,Low,0,1,1,3,4,4,2,4,0
+27,Finance,Analyst,Medical,High,0,1,0,4,3,17,4,3,0
+43,Sales,Executive,Other,Low,7,0,0,3,2,21,2,4,0
+34,Sales,Analyst,Technical Degree,Medium,13,0,0,3,2,6,2,3,0
+33,IT,Engineer,Technical Degree,High,23,1,0,2,4,8,2,3,0
+18,Sales,Director,Other,High,6,8,0,4,3,11,1,3,1
+41,Finance,Specialist,Marketing,High,1,0,0,2,3,16,3,3,0
+24,Sales,Executive,Other,High,0,1,0,1,3,1,1,3,0
+36,Sales,Specialist,Marketing,Medium,11,3,1,3,4,14,3,3,0
+38,Sales,Manager,Other,High,6,0,0,4,1,5,2,3,0
+48,Finance,Analyst,Technical Degree,High,6,1,0,1,1,5,1,3,0
+24,IT,Manager,Life Sciences,Low,10,4,0,4,2,4,2,3,0
+18,IT,Executive,Life Sciences,Low,8,6,0,3,2,6,3,3,0
+37,R&D,Director,Technical Degree,Medium,12,2,0,4,2,26,2,3,0
+52,Finance,Engineer,Life Sciences,Medium,0,3,0,1,1,7,1,4,0
+47,Sales,Analyst,Marketing,High,9,0,1,2,4,27,2,3,0
+37,Sales,Manager,Technical Degree,High,13,8,0,3,2,1,3,3,0
+31,IT,Director,Marketing,Low,2,0,1,2,4,11,2,3,0
+43,Sales,Analyst,Technical Degree,Low,7,4,1,3,2,15,4,3,0
+27,Sales,Specialist,Marketing,Very High,2,0,0,1,4,10,1,3,0
+40,Sales,Engineer,Marketing,Low,22,8,0,3,4,8,2,3,0
+40,Sales,Director,Life Sciences,Medium,0,3,1,2,1,7,3,3,0
+45,Sales,Analyst,Technical Degree,Medium,6,4,1,3,4,17,3,3,0
+60,HR,Engineer,Other,Medium,1,0,0,1,3,15,2,3,0
+39,R&D,Director,Life Sciences,Low,8,1,0,3,1,1,0,3,0
+31,IT,Specialist,Marketing,Low,1,2,0,2,2,16,1,3,0
+35,IT,Specialist,Marketing,Low,1,4,1,1,1,4,4,3,0
+20,R&D,Manager,Other,Medium,4,0,0,2,3,2,1,3,0
+29,Sales,Executive,Other,Medium,17,9,0,3,3,18,3,3,0
+32,R&D,Manager,Marketing,Low,1,6,1,4,4,5,0,4,0
+31,HR,Engineer,Other,High,1,0,0,2,3,14,4,3,0
+37,Sales,Manager,Medical,High,9,5,0,3,3,2,2,3,0
+28,HR,Director,Life Sciences,Low,4,2,0,4,3,1,2,3,0
+46,R&D,Analyst,Technical Degree,Medium,16,1,1,4,3,6,2,3,0
+36,HR,Director,Other,High,1,1,0,1,2,1,4,4,0
+35,R&D,Manager,Other,Medium,7,2,0,4,2,12,5,3,0
+33,Sales,Executive,Medical,Medium,1,3,0,2,1,2,1,3,0
+37,Marketing,Director,Technical Degree,High,1,1,0,2,4,5,2,4,0
+43,Finance,Director,Medical,Very High,8,2,0,4,2,1,0,4,0
+28,Sales,Director,Technical Degree,High,6,3,0,3,3,3,3,3,0
+30,IT,Executive,Life Sciences,Medium,9,3,0,2,4,13,3,3,0
+33,R&D,Director,Other,High,2,0,1,2,2,1,8,3,0
+23,IT,Engineer,Life Sciences,Medium,4,5,1,1,1,9,6,3,1
+28,IT,Specialist,Technical Degree,High,3,1,0,3,3,22,4,4,0
+31,R&D,Executive,Other,Medium,28,0,0,4,4,10,3,3,0
+43,Sales,Engineer,Medical,Low,2,0,0,3,2,14,1,3,0
+38,Sales,Executive,Marketing,High,2,1,1,1,4,1,3,3,0
+37,R&D,Executive,Medical,Medium,3,6,0,1,2,2,3,3,0
+43,HR,Specialist,Marketing,Medium,5,1,0,3,1,20,2,3,0
+34,Sales,Analyst,Medical,Very High,2,4,0,1,3,11,3,3,0
+39,Sales,Engineer,Technical Degree,Low,17,0,0,1,1,9,1,3,0
+35,IT,Executive,Life Sciences,Medium,2,1,0,1,3,9,3,3,0
+38,Marketing,Executive,Marketing,Low,15,14,0,3,3,4,2,4,0
+30,R&D,Manager,Technical Degree,High,0,4,0,1,4,1,0,3,0
+18,Sales,Director,Life Sciences,High,7,0,0,4,2,13,5,3,0
+34,Sales,Analyst,Life Sciences,Medium,16,2,0,4,1,10,2,3,1
+48,Sales,Specialist,Other,High,1,0,0,2,1,5,2,3,0
+44,Marketing,Engineer,Other,Medium,24,1,0,4,1,20,0,3,0
+44,Sales,Executive,Other,High,4,4,0,2,4,3,4,3,0
+47,HR,Director,Marketing,Medium,20,4,0,3,4,3,1,3,0
+36,Sales,Engineer,Marketing,Medium,7,0,0,1,4,18,5,3,0
+37,HR,Specialist,Life Sciences,Very High,2,7,0,4,3,14,4,3,0
+30,Finance,Analyst,Marketing,Medium,1,2,0,2,1,6,1,3,0
+33,IT,Manager,Life Sciences,Low,2,1,0,3,3,1,1,4,0
+41,Sales,Analyst,Technical Degree,Medium,0,2,0,2,1,2,2,3,0
+46,Sales,Manager,Medical,Very High,1,2,1,1,1,9,1,4,0
+34,Sales,Engineer,Life Sciences,Medium,0,2,0,4,2,4,3,3,0
+31,Marketing,Analyst,Life Sciences,Low,3,1,0,3,1,16,4,3,0
+36,IT,Analyst,Technical Degree,Medium,11,2,0,2,4,26,2,3,0
+41,HR,Analyst,Other,Medium,1,0,0,3,4,14,4,3,0
+23,HR,Specialist,Other,Low,0,5,0,2,4,4,2,3,0
+18,Finance,Engineer,Other,High,7,2,0,2,2,13,4,3,1
+31,Sales,Manager,Life Sciences,Very High,1,0,0,1,2,3,4,3,0
+25,Marketing,Analyst,Life Sciences,Medium,0,4,0,1,3,1,2,3,0
+31,R&D,Engineer,Marketing,Medium,1,8,0,2,1,1,3,3,0
+34,R&D,Director,Marketing,Medium,18,8,1,4,1,4,2,3,0
+31,R&D,Specialist,Medical,Low,12,1,1,3,4,21,4,3,0
+49,Sales,Specialist,Medical,Very High,3,0,0,3,4,2,1,3,0
+38,Sales,Director,Marketing,Medium,7,2,0,1,4,2,2,3,0
+38,Finance,Engineer,Life Sciences,Medium,5,0,0,4,4,30,4,3,0
+41,Sales,Manager,Technical Degree,High,7,8,0,2,4,1,1,3,0
+25,HR,Engineer,Marketing,Medium,8,0,0,1,4,13,5,3,0
+45,Sales,Engineer,Life Sciences,High,6,0,0,2,1,3,1,3,0
+35,R&D,Executive,Marketing,Low,2,1,0,2,2,1,1,3,0
+42,Sales,Specialist,Other,High,0,1,0,1,4,22,1,3,0
+26,R&D,Manager,Marketing,Very High,4,4,0,4,1,1,2,3,0
+22,Finance,Executive,Other,High,15,1,0,3,4,7,3,4,0
+43,Sales,Director,Life Sciences,Very High,5,0,1,1,3,2,2,3,0
+39,HR,Engineer,Other,Low,12,0,0,4,3,1,3,3,0
+27,R&D,Director,Marketing,Medium,33,2,0,2,1,1,2,3,0
+28,Finance,Specialist,Other,High,1,0,0,1,2,1,0,3,0
+46,Marketing,Executive,Technical Degree,Medium,8,2,0,3,3,1,2,3,0
+25,Finance,Executive,Other,Medium,7,2,0,3,3,12,3,3,0
+50,Sales,Manager,Other,Medium,27,3,0,2,2,5,5,3,0
+27,Sales,Engineer,Medical,Low,29,8,0,1,3,3,2,3,0
+41,Sales,Manager,Technical Degree,Medium,8,7,0,3,4,4,1,3,0
+33,HR,Executive,Life Sciences,Low,1,8,0,1,2,23,3,3,0
+41,Sales,Executive,Other,High,11,0,0,3,3,21,2,3,0
+31,R&D,Manager,Technical Degree,Low,0,0,0,2,2,11,4,3,0
+34,HR,Executive,Life Sciences,Low,10,1,0,2,4,19,3,3,0
+36,R&D,Analyst,Technical Degree,Medium,16,6,0,1,3,3,3,3,0
+26,IT,Specialist,Medical,Medium,3,10,0,4,1,4,1,3,0
+42,Sales,Engineer,Life Sciences,High,6,5,1,4,3,8,0,3,0
+31,Sales,Specialist,Life Sciences,Medium,3,0,0,2,3,8,8,3,0
+33,Finance,Engineer,Other,Medium,4,8,0,3,4,5,2,3,0
+27,R&D,Executive,Marketing,High,2,1,0,4,1,4,4,3,0
+18,Finance,Manager,Life Sciences,Medium,10,0,1,2,1,30,0,3,1
+34,R&D,Manager,Life Sciences,Low,19,1,1,3,1,15,3,3,0
+57,Sales,Executive,Medical,Medium,19,0,0,3,4,5,4,3,0
+43,IT,Engineer,Medical,Very High,1,2,0,4,4,11,4,3,0
+35,IT,Executive,Medical,Medium,14,1,0,2,4,2,2,3,0
+33,Finance,Engineer,Other,Medium,9,1,0,3,4,1,2,3,0
+36,Sales,Executive,Life Sciences,Low,2,2,1,3,4,3,4,3,0
+40,HR,Executive,Medical,Low,0,6,0,1,1,4,0,3,0
+25,R&D,Executive,Medical,Medium,2,3,0,1,2,1,4,3,0
+46,Sales,Manager,Technical Degree,Medium,17,1,1,4,4,15,0,3,0
+42,Marketing,Engineer,Technical Degree,Low,7,5,1,1,2,4,3,3,0
+42,Sales,Director,Medical,Very High,8,7,0,2,3,7,0,3,0
+39,Marketing,Executive,Other,High,2,0,0,4,3,1,7,3,0
+36,R&D,Specialist,Marketing,Medium,8,2,0,4,4,1,2,3,0
+42,Sales,Specialist,Technical Degree,High,0,1,1,1,3,19,2,3,0
+41,R&D,Manager,Technical Degree,Low,3,0,1,3,2,8,1,3,0
+32,IT,Analyst,Life Sciences,Medium,6,3,0,2,3,27,4,3,0
+30,Finance,Director,Life Sciences,High,1,5,0,2,3,30,6,3,0
+36,IT,Manager,Medical,High,12,0,1,2,2,4,2,3,0
+49,Finance,Analyst,Life Sciences,High,1,5,0,4,3,3,1,3,0
+24,Finance,Manager,Life Sciences,Medium,7,5,0,2,4,17,1,4,0
+22,IT,Specialist,Marketing,Very High,3,7,1,3,2,30,0,3,0
+37,Sales,Executive,Other,Low,6,0,0,3,2,8,4,3,0
+36,R&D,Engineer,Medical,High,0,7,0,1,1,14,1,3,0
+37,Sales,Executive,Marketing,Very High,0,1,1,2,1,13,3,3,0
+38,Marketing,Specialist,Medical,Low,16,2,1,4,2,3,4,3,0
+33,Marketing,Engineer,Other,High,2,0,0,1,2,7,6,3,0
+49,Sales,Analyst,Medical,Low,11,0,0,3,1,16,3,3,0
+21,Finance,Analyst,Life Sciences,Medium,35,3,0,2,4,10,6,3,0
+28,Marketing,Specialist,Other,Medium,1,1,0,3,3,1,3,3,0
+35,Sales,Engineer,Marketing,Medium,2,0,0,1,3,3,2,3,0
+21,HR,Executive,Marketing,Very High,7,0,1,3,3,1,4,3,0
+34,Marketing,Specialist,Technical Degree,High,23,3,0,2,2,2,1,3,0
+50,Sales,Analyst,Marketing,Medium,17,0,0,2,4,21,5,3,0
+36,Finance,Specialist,Technical Degree,High,4,4,0,1,1,1,4,3,0
+38,Sales,Executive,Life Sciences,Very High,11,0,1,2,4,2,1,3,0
+24,Marketing,Manager,Marketing,Low,1,0,0,3,4,3,2,3,0
+30,Marketing,Director,Other,Very High,26,1,0,3,3,8,2,4,0
+32,Marketing,Director,Technical Degree,Low,23,1,0,4,1,6,3,3,0
+33,R&D,Director,Marketing,High,1,1,0,4,4,2,1,3,0
+47,IT,Manager,Life Sciences,Medium,2,1,0,4,1,1,4,3,0
+41,IT,Executive,Other,Low,0,9,0,3,2,2,1,4,0
+25,R&D,Engineer,Other,Medium,2,3,0,3,3,6,3,3,0
+38,IT,Specialist,Life Sciences,High,11,0,0,1,1,2,5,3,0
+40,Sales,Executive,Marketing,Medium,3,1,0,4,2,26,1,4,0
+46,HR,Manager,Medical,Low,0,6,0,3,2,5,0,3,0
+50,Sales,Analyst,Marketing,Medium,2,1,0,1,2,1,4,3,0
+26,Sales,Director,Technical Degree,Very High,27,0,0,3,4,11,2,4,0
+28,Sales,Director,Technical Degree,Medium,6,4,0,1,4,3,2,3,0
+24,Finance,Executive,Marketing,Low,3,2,0,4,3,9,4,3,0
+33,R&D,Director,Technical Degree,Medium,1,2,0,4,3,2,2,3,0
+40,Finance,Director,Medical,Low,29,0,0,4,2,7,1,3,0
+44,Sales,Executive,Medical,High,12,0,0,3,3,13,2,3,0
+35,R&D,Executive,Other,High,2,2,0,3,4,23,0,3,0
+33,R&D,Manager,Technical Degree,Medium,0,0,1,1,3,2,2,4,0
+37,IT,Manager,Marketing,Medium,0,2,1,2,1,3,2,3,0
+28,R&D,Director,Other,High,0,2,0,2,4,5,0,3,0
+54,HR,Executive,Medical,Medium,6,1,0,4,2,23,1,3,0
+21,IT,Executive,Other,High,18,8,0,2,2,20,3,3,0
+37,HR,Director,Life Sciences,High,4,5,0,4,3,1,0,3,0
+54,Sales,Engineer,Technical Degree,High,12,3,0,1,4,1,1,4,0
+36,Sales,Analyst,Marketing,Medium,4,0,0,2,2,6,1,3,0
+34,IT,Specialist,Medical,Medium,8,0,0,2,2,1,3,3,0
+32,Sales,Specialist,Other,Very High,9,2,1,4,4,3,5,3,0
+34,IT,Director,Marketing,Medium,1,0,0,1,4,1,2,3,0
+48,R&D,Specialist,Technical Degree,High,3,11,1,2,2,9,4,3,0
+18,Marketing,Manager,Marketing,Low,7,0,1,2,3,26,3,3,0
+49,IT,Manager,Technical Degree,High,0,2,0,2,3,30,1,3,0
+23,Marketing,Engineer,Technical Degree,Medium,3,1,0,1,3,4,3,4,0
+33,R&D,Director,Technical Degree,Low,5,3,0,1,1,8,4,3,0
+32,Finance,Manager,Other,Low,35,0,0,2,4,17,0,3,1
+41,R&D,Director,Technical Degree,High,4,1,0,4,2,1,1,4,0
+21,R&D,Director,Marketing,High,11,0,0,4,1,10,1,3,0
+40,HR,Executive,Life Sciences,Medium,3,6,0,2,3,4,1,3,0
+54,IT,Analyst,Marketing,Low,11,0,1,1,1,2,3,4,0
+23,Marketing,Analyst,Other,High,6,7,0,2,2,4,1,3,0
+37,Finance,Director,Technical Degree,Low,15,5,1,1,2,1,5,3,0
+30,R&D,Analyst,Life Sciences,Medium,3,1,0,2,4,10,0,3,0
+39,R&D,Analyst,Other,Low,6,4,1,1,3,2,2,3,0
+36,Finance,Specialist,Medical,Low,6,0,0,3,3,3,2,3,0
+30,Sales,Specialist,Medical,Low,3,10,0,4,1,1,2,3,1
+40,Sales,Executive,Medical,Medium,1,2,1,3,3,17,4,3,0
+52,R&D,Engineer,Life Sciences,Low,0,1,0,4,1,6,2,3,0
+34,Sales,Manager,Marketing,Medium,0,1,0,1,2,7,2,3,0
+42,Sales,Manager,Life Sciences,Medium,14,0,0,3,2,7,1,3,0
+24,Sales,Specialist,Life Sciences,Medium,1,13,0,4,2,4,2,3,0
+27,Sales,Director,Life Sciences,Medium,1,0,0,2,2,1,1,3,0
+40,Sales,Analyst,Medical,High,9,3,1,1,2,12,3,3,0
+49,Marketing,Executive,Marketing,Low,2,1,0,1,1,1,1,3,0
+39,R&D,Engineer,Life Sciences,Medium,4,8,0,2,2,1,4,3,0
+33,R&D,Specialist,Marketing,Low,1,0,1,2,1,11,1,3,0
+35,Finance,Director,Technical Degree,Low,22,2,0,4,2,2,1,3,0
+24,Sales,Executive,Life Sciences,Medium,13,1,0,1,1,3,3,4,0
+41,Marketing,Director,Life Sciences,Medium,13,3,0,4,1,5,1,3,0
+43,IT,Executive,Life Sciences,High,3,0,0,2,1,5,2,3,0
+31,Sales,Specialist,Technical Degree,Medium,10,0,0,1,3,11,3,3,0
+31,R&D,Executive,Technical Degree,Very High,1,0,0,2,1,8,8,3,0
+38,IT,Analyst,Medical,Low,0,4,0,4,1,9,1,3,0
+32,Marketing,Executive,Other,Low,0,0,0,4,2,11,3,3,0
+35,R&D,Engineer,Marketing,Low,6,2,0,4,1,3,1,3,0
+54,HR,Executive,Other,Low,4,0,1,1,1,3,3,3,0
+33,Sales,Manager,Life Sciences,Medium,5,5,0,2,4,5,3,3,0
+32,Marketing,Executive,Life Sciences,High,0,8,0,2,3,3,1,4,0
+30,Sales,Director,Medical,Low,3,2,1,4,4,30,4,3,0
+42,Marketing,Specialist,Other,Very High,8,1,0,4,2,15,4,3,0
+34,HR,Manager,Life Sciences,High,4,0,1,4,3,1,0,4,0
+30,HR,Specialist,Other,Medium,9,0,0,4,3,1,4,3,0
+47,R&D,Director,Medical,Low,1,0,1,3,4,1,0,3,0
+48,Sales,Engineer,Other,Low,11,3,0,3,3,2,0,4,0
+30,Sales,Analyst,Marketing,Low,6,2,0,3,4,1,1,3,0
+19,Sales,Engineer,Medical,Low,1,8,0,4,1,6,2,4,0
+45,Sales,Manager,Other,Medium,1,1,0,4,4,17,3,3,0
+29,IT,Director,Life Sciences,Low,6,3,1,2,3,12,2,3,0
+43,R&D,Director,Technical Degree,Medium,12,2,0,1,3,2,3,3,0
+18,Sales,Analyst,Technical Degree,Very High,3,2,0,2,2,4,3,3,0
+44,Marketing,Executive,Medical,High,2,0,0,3,2,6,0,3,0
+25,IT,Manager,Technical Degree,Very High,14,1,0,2,2,14,1,3,0
+42,Marketing,Analyst,Marketing,Low,7,1,0,4,2,16,1,3,0
+36,Marketing,Specialist,Medical,Medium,4,3,0,3,3,21,1,3,0
+27,Sales,Analyst,Life Sciences,Medium,4,8,0,3,2,6,2,3,0
+32,R&D,Specialist,Life Sciences,Low,1,1,0,1,4,10,4,3,0
+42,Finance,Specialist,Medical,Low,6,0,1,1,1,1,3,3,0
+36,Finance,Director,Technical Degree,High,3,2,0,3,3,7,5,3,0
+41,Sales,Analyst,Technical Degree,High,35,2,0,3,2,2,0,4,0
+53,IT,Director,Life Sciences,Medium,4,0,1,2,3,5,3,3,0
+21,Sales,Director,Marketing,Medium,4,4,0,3,2,9,1,3,0
+50,Sales,Engineer,Technical Degree,Medium,5,12,0,4,3,2,2,3,0
+36,R&D,Engineer,Marketing,Low,17,8,0,2,2,1,1,3,0
+27,HR,Director,Technical Degree,Medium,11,0,0,4,1,1,1,3,0
+24,HR,Director,Medical,Low,4,6,0,4,2,1,3,3,0
+34,Sales,Specialist,Other,Low,8,3,0,4,4,1,2,4,0
+44,IT,Director,Life Sciences,Very High,6,1,0,3,3,1,3,3,0
+34,Sales,Manager,Medical,Medium,4,2,1,1,3,2,3,4,1
+49,Sales,Analyst,Technical Degree,High,1,5,0,1,4,2,1,3,0
+22,IT,Manager,Life Sciences,Medium,4,1,1,4,4,30,4,3,1
+35,Marketing,Engineer,Other,Medium,1,1,0,3,1,3,3,3,1
+24,IT,Manager,Other,Low,17,2,0,2,3,1,3,3,0
+39,IT,Executive,Technical Degree,Low,2,2,0,4,1,7,3,3,0
+43,Finance,Executive,Life Sciences,Low,21,0,1,2,3,17,6,3,0
+32,HR,Engineer,Technical Degree,High,5,6,0,2,3,10,3,4,0
+18,Sales,Manager,Other,High,6,3,0,3,1,3,4,3,0
+37,R&D,Analyst,Medical,Medium,5,3,1,3,3,7,5,3,0
+39,R&D,Engineer,Medical,Medium,0,0,0,1,3,11,1,3,0
+39,Sales,Executive,Marketing,Very High,3,2,1,1,1,11,4,3,1
+47,Finance,Engineer,Other,Low,0,0,0,3,2,9,0,3,0
+26,R&D,Manager,Other,Medium,6,0,1,4,1,18,1,3,0
+42,Sales,Manager,Technical Degree,Medium,4,2,1,1,3,18,3,3,0
+46,Sales,Manager,Marketing,High,10,1,0,2,4,7,2,3,0
+19,Finance,Specialist,Marketing,Very High,1,2,0,4,2,5,3,4,0
+38,Sales,Manager,Life Sciences,Low,1,0,0,2,4,9,7,3,0
+31,IT,Director,Technical Degree,High,3,1,1,3,2,15,5,3,0
+35,R&D,Executive,Medical,High,18,0,0,2,4,1,3,3,0
+39,R&D,Executive,Life Sciences,Low,8,13,0,4,2,30,3,3,0
+31,HR,Specialist,Marketing,Medium,3,2,0,3,1,1,3,3,0
+29,IT,Executive,Medical,Medium,5,3,0,4,2,5,1,3,0
+36,R&D,Executive,Other,Very High,0,1,0,2,2,18,4,3,0
+26,Finance,Engineer,Technical Degree,Low,29,0,0,4,2,2,5,3,0
+26,HR,Manager,Marketing,High,7,11,0,3,3,5,5,3,0
+42,Sales,Director,Other,Medium,2,1,0,2,4,1,1,3,0
+25,IT,Director,Marketing,High,6,1,0,2,1,4,1,4,0
+41,IT,Engineer,Medical,Medium,0,3,0,1,4,1,0,3,0
+40,Finance,Director,Life Sciences,Medium,23,0,1,1,4,4,1,3,0
+20,IT,Engineer,Medical,High,1,4,1,4,1,4,1,3,0
+29,IT,Director,Technical Degree,High,7,2,0,1,3,30,0,4,0
+46,Finance,Executive,Technical Degree,High,1,0,0,1,2,30,5,3,0
+27,IT,Analyst,Marketing,Low,8,0,0,1,3,1,1,3,0
+31,Finance,Manager,Medical,High,10,0,0,1,3,11,1,3,0
+40,Finance,Analyst,Life Sciences,Low,7,6,0,3,2,1,2,3,0
+43,HR,Executive,Technical Degree,Medium,6,3,0,3,4,1,7,4,0
+33,Finance,Specialist,Life Sciences,Medium,15,0,0,1,2,1,5,4,0
+30,Sales,Engineer,Other,Medium,0,0,1,4,1,30,4,4,0
+48,IT,Director,Marketing,Medium,2,3,0,3,2,25,1,4,0
+51,IT,Director,Life Sciences,Very High,1,2,0,1,4,1,4,4,0
+44,Sales,Executive,Marketing,Low,30,1,0,3,3,1,1,3,0
+36,IT,Director,Other,High,3,1,1,2,3,2,1,3,0
+28,Sales,Executive,Life Sciences,Medium,9,0,0,3,2,6,5,3,0
+28,R&D,Analyst,Life Sciences,Low,8,3,0,3,1,7,3,4,0
+40,Finance,Specialist,Other,Low,1,10,0,4,4,2,4,3,0
+39,Sales,Engineer,Medical,Very High,1,0,0,3,3,12,5,3,0
+48,IT,Director,Life Sciences,High,2,2,0,4,2,3,2,3,0
+41,IT,Specialist,Life Sciences,Very High,3,1,0,2,1,22,2,3,0
+22,R&D,Specialist,Technical Degree,Very High,1,1,0,1,1,9,2,3,0
+45,Sales,Specialist,Medical,Low,0,0,0,4,3,5,2,3,0
+27,Sales,Manager,Life Sciences,Medium,14,5,0,3,3,14,6,3,0
+32,HR,Specialist,Other,High,23,1,1,3,4,15,2,3,0
+38,Marketing,Executive,Marketing,Medium,2,2,0,4,1,3,1,3,0
+53,HR,Manager,Other,Medium,2,1,1,2,4,3,1,3,0
+60,Sales,Manager,Medical,Medium,0,0,0,1,1,24,3,4,0
+41,HR,Specialist,Technical Degree,Medium,7,0,0,3,1,1,4,3,0
+34,R&D,Director,Technical Degree,Medium,12,3,0,2,2,1,1,3,0
+40,IT,Director,Technical Degree,Low,1,0,0,1,3,5,6,3,0
+43,Sales,Director,Other,Medium,1,3,1,1,1,14,2,3,1
+33,Finance,Director,Marketing,Medium,10,1,1,3,4,13,3,3,0
+52,R&D,Executive,Marketing,Medium,6,1,0,4,3,22,5,3,0
+38,Marketing,Director,Life Sciences,Low,0,1,0,3,4,6,0,3,0
+40,R&D,Engineer,Marketing,High,6,1,0,3,3,1,5,3,0
+41,HR,Specialist,Marketing,Low,2,0,0,3,3,7,4,3,0
+39,Marketing,Manager,Life Sciences,Medium,3,1,0,2,1,13,2,3,0
+43,Sales,Engineer,Other,High,10,3,0,4,2,1,3,3,0
+30,Marketing,Director,Other,Medium,11,3,1,2,1,1,2,4,0
+30,Finance,Engineer,Medical,Medium,3,1,0,3,3,1,3,3,0
+26,Sales,Manager,Other,High,20,1,1,4,1,8,5,3,0
+39,R&D,Director,Technical Degree,Medium,3,0,1,1,1,19,1,3,0
+43,Finance,Engineer,Technical Degree,High,10,0,1,4,3,9,3,3,0
+40,Sales,Executive,Medical,High,4,0,0,3,3,30,2,3,0
+51,HR,Executive,Marketing,High,15,6,0,4,1,1,3,3,0
+35,R&D,Specialist,Medical,Medium,16,0,0,1,1,20,2,3,0
+42,HR,Specialist,Life Sciences,Low,0,0,0,1,1,15,3,3,0
+26,Sales,Engineer,Medical,Medium,19,0,0,4,4,3,2,3,0
+32,IT,Manager,Medical,Medium,12,0,1,1,1,30,3,3,0
+42,Marketing,Executive,Technical Degree,Medium,10,3,1,2,4,3,2,3,0
+43,Marketing,Analyst,Life Sciences,Medium,1,0,1,4,2,19,1,4,0
+33,Finance,Specialist,Life Sciences,Medium,11,0,1,1,4,19,2,3,0
+35,Sales,Executive,Medical,Low,13,3,0,1,1,12,0,3,0
+22,Finance,Director,Life Sciences,Medium,2,1,0,4,2,7,5,3,0
+32,Sales,Engineer,Life Sciences,Medium,21,3,0,2,4,1,5,3,0
+44,Sales,Executive,Other,High,0,2,0,4,4,6,4,3,0
+41,R&D,Executive,Life Sciences,Low,1,0,1,1,3,3,2,3,0
+40,R&D,Engineer,Marketing,Medium,5,3,0,4,2,14,4,3,0
+36,IT,Specialist,Life Sciences,Very High,6,0,0,1,3,12,3,3,0
+36,Finance,Specialist,Technical Degree,Low,7,2,0,3,2,21,0,3,0
+30,R&D,Analyst,Other,Medium,0,1,0,4,4,1,0,3,0
+42,Sales,Analyst,Technical Degree,Low,22,0,0,4,3,14,1,3,0
+39,Marketing,Specialist,Technical Degree,High,0,2,1,1,1,25,3,3,0
+40,R&D,Specialist,Marketing,Medium,1,6,0,1,4,14,3,3,0
+31,R&D,Specialist,Other,Medium,0,15,0,1,2,1,3,3,0
+18,Sales,Specialist,Medical,Medium,5,2,0,1,2,1,3,3,0
+45,IT,Executive,Life Sciences,Very High,18,1,0,4,3,1,4,3,0
+31,Finance,Analyst,Marketing,Low,7,0,0,1,3,8,1,3,0
+28,Sales,Engineer,Marketing,Low,12,0,1,4,2,8,3,3,0
+42,Sales,Manager,Medical,High,0,1,0,2,4,30,6,3,0
+32,Finance,Engineer,Marketing,Medium,5,1,0,4,3,4,1,4,0
+45,Finance,Director,Medical,Very High,4,7,0,1,1,3,3,3,0
+41,Sales,Manager,Medical,Medium,4,1,0,1,2,8,5,3,0
+42,Marketing,Executive,Medical,High,0,1,0,2,1,15,2,3,0
+23,Sales,Director,Marketing,Medium,8,1,0,4,2,24,4,3,0
+46,R&D,Analyst,Medical,High,4,5,0,2,1,14,1,3,0
+38,Marketing,Manager,Marketing,Very High,10,3,1,4,4,5,1,3,0
+32,R&D,Specialist,Other,Medium,4,2,0,1,2,9,0,4,0
+37,HR,Director,Medical,Low,1,1,0,4,4,17,1,4,0
+20,R&D,Executive,Marketing,Medium,7,5,0,1,3,6,3,3,0
+39,Sales,Manager,Marketing,Low,1,0,0,1,2,2,3,3,0
+26,Marketing,Specialist,Marketing,Low,14,6,1,3,4,1,3,3,0
+23,R&D,Director,Life Sciences,Medium,6,2,1,3,1,1,2,3,0
+22,IT,Executive,Life Sciences,Medium,1,1,0,4,4,11,1,3,0
+46,Sales,Director,Medical,Medium,22,2,1,1,2,1,3,3,0
+30,Sales,Manager,Other,Medium,5,3,1,2,4,2,1,3,0
+49,Sales,Specialist,Medical,High,0,0,1,1,1,3,1,4,0
+31,Finance,Analyst,Technical Degree,Low,6,6,0,2,1,7,2,3,0
+20,R&D,Executive,Technical Degree,Low,2,1,0,4,1,4,4,3,0
+25,IT,Manager,Other,Low,11,1,0,4,3,10,0,3,0
+47,R&D,Specialist,Other,Medium,11,0,1,2,2,1,2,3,0
+34,Marketing,Analyst,Other,Low,27,1,0,2,1,1,1,4,0
+31,Sales,Director,Life Sciences,Medium,4,2,0,1,3,6,2,4,0
+37,IT,Specialist,Life Sciences,Medium,4,1,0,4,1,3,3,3,0
+40,IT,Analyst,Technical Degree,High,9,3,0,1,4,3,5,3,0
+46,IT,Manager,Other,Low,0,1,0,2,2,1,2,3,0
+49,IT,Specialist,Marketing,High,5,9,1,3,4,20,4,3,0
+32,Finance,Specialist,Technical Degree,High,5,2,0,3,3,10,5,3,0
+24,HR,Engineer,Other,High,0,4,1,3,4,1,2,3,0
+32,Sales,Executive,Marketing,Very High,3,0,0,2,4,1,3,3,0
+38,Sales,Specialist,Other,Low,13,1,0,1,1,30,2,3,0
+27,Marketing,Analyst,Medical,Low,13,1,0,4,4,10,4,3,0
+27,HR,Executive,Marketing,Very High,0,2,0,2,1,4,4,3,0
+39,IT,Manager,Medical,Medium,0,5,0,3,1,10,2,3,0
+35,R&D,Executive,Life Sciences,Medium,2,0,0,1,2,12,2,3,0
+36,Sales,Engineer,Technical Degree,High,14,0,0,4,3,13,6,3,0
+29,Sales,Manager,Other,High,0,5,1,4,3,5,0,3,0
+33,Finance,Specialist,Technical Degree,Very High,8,0,0,2,3,5,1,3,0
+27,R&D,Director,Other,Very High,0,3,0,2,1,1,5,4,0
+44,Sales,Manager,Medical,High,6,2,0,4,3,23,3,4,0
+45,R&D,Manager,Marketing,Medium,3,5,0,4,1,8,0,3,0
+19,Sales,Engineer,Marketing,High,10,0,0,3,2,2,1,3,0
+27,HR,Analyst,Other,Low,1,0,0,4,3,22,2,3,0
+22,Sales,Manager,Medical,Low,7,2,0,2,1,22,2,3,0
+30,IT,Analyst,Other,Very High,1,8,0,1,3,30,2,3,0
+35,R&D,Executive,Other,Medium,8,1,0,3,3,18,2,3,0
+22,R&D,Director,Other,Low,14,1,1,3,2,30,2,3,0
+27,Sales,Engineer,Marketing,Low,0,2,0,4,4,2,4,3,0
+26,Sales,Specialist,Other,High,14,7,0,1,3,16,2,3,0
+37,R&D,Manager,Marketing,Medium,6,5,1,3,2,15,1,4,0
+36,R&D,Director,Life Sciences,High,0,15,0,2,3,2,1,3,0
+29,HR,Director,Medical,Low,3,0,0,4,3,1,2,4,0
+37,Sales,Analyst,Life Sciences,High,1,0,0,2,3,30,2,3,0
+31,Finance,Manager,Other,High,8,2,0,4,3,3,3,3,0
+33,IT,Director,Marketing,Medium,9,5,0,3,4,18,2,3,0
+51,IT,Engineer,Medical,Medium,0,1,0,4,4,1,1,3,0
+48,Sales,Specialist,Technical Degree,Low,4,0,1,1,3,1,5,3,0
+24,R&D,Executive,Medical,Very High,11,4,1,2,3,5,3,3,0
+43,Sales,Executive,Medical,High,19,0,0,1,2,2,3,3,0
+43,Sales,Analyst,Other,Very High,5,1,0,2,2,10,4,3,0
+25,Marketing,Director,Life Sciences,Medium,21,2,0,2,1,7,4,3,0
+43,Sales,Executive,Life Sciences,High,5,2,0,4,4,1,3,3,0
+49,R&D,Analyst,Technical Degree,High,3,3,0,3,3,1,2,3,0
+25,HR,Specialist,Other,High,13,1,0,3,4,4,4,4,0
+27,Finance,Manager,Medical,Very High,4,2,0,1,2,1,1,3,0
+45,HR,Engineer,Life Sciences,Medium,4,2,0,4,4,14,1,3,0
+38,Sales,Specialist,Life Sciences,Low,4,2,1,3,4,4,1,3,0
+40,R&D,Specialist,Marketing,High,13,3,0,2,3,1,3,4,0
+39,R&D,Executive,Medical,High,12,0,1,2,3,5,4,3,0
+39,Sales,Executive,Other,Medium,3,0,1,4,2,1,6,3,0
+24,R&D,Engineer,Life Sciences,Low,2,0,0,1,3,1,3,3,0
+45,Sales,Manager,Other,Medium,4,0,1,4,2,2,2,3,0
+46,Sales,Specialist,Medical,Medium,5,2,0,1,2,17,3,3,0
+33,R&D,Director,Medical,Medium,1,5,0,4,1,23,5,3,0
+35,Sales,Executive,Life Sciences,High,11,3,0,2,1,15,2,4,0
+22,HR,Specialist,Technical Degree,High,4,4,0,4,1,3,0,3,0
+40,Finance,Manager,Other,Low,2,1,0,3,4,2,3,4,0
+41,IT,Analyst,Other,Medium,0,1,0,3,1,7,2,4,0
+35,Sales,Manager,Marketing,Medium,1,1,0,4,3,11,2,3,0
+46,Sales,Specialist,Medical,Low,20,0,0,1,3,30,5,3,0
+32,Sales,Specialist,Medical,High,2,0,0,1,1,1,3,3,0
+41,HR,Engineer,Life Sciences,Very High,1,2,0,2,4,1,3,4,0
+26,Finance,Specialist,Life Sciences,Medium,4,13,0,2,2,10,0,3,0
+35,Sales,Executive,Life Sciences,High,2,0,0,1,4,16,2,3,0
+34,Marketing,Director,Marketing,Very High,0,0,0,4,4,16,1,3,0
+38,Sales,Engineer,Technical Degree,High,2,4,0,2,2,10,6,4,0
+32,R&D,Specialist,Life Sciences,Low,5,0,1,1,2,27,3,3,0
+34,Finance,Manager,Life Sciences,Very High,5,5,0,1,2,6,2,3,0
+43,IT,Specialist,Life Sciences,Medium,3,3,0,4,3,22,1,3,0
+32,Finance,Manager,Marketing,Medium,4,8,0,3,2,30,2,3,0
+21,IT,Manager,Other,Low,23,1,1,1,2,16,3,3,1
+51,R&D,Specialist,Technical Degree,Medium,3,3,0,2,4,3,5,4,0
+48,IT,Manager,Other,Low,2,1,0,4,4,1,1,3,0
+24,Sales,Director,Medical,Low,1,2,0,4,1,7,0,3,0
+42,IT,Analyst,Medical,Medium,4,1,0,4,4,5,0,3,0
+31,R&D,Engineer,Life Sciences,High,9,0,0,3,2,18,5,3,0
+38,IT,Specialist,Other,High,1,2,0,3,3,1,1,3,0
+38,R&D,Analyst,Marketing,Medium,8,2,1,2,4,2,3,3,0
+33,HR,Manager,Technical Degree,High,0,4,0,2,4,12,1,3,0
+28,R&D,Manager,Other,High,3,3,0,4,2,1,5,3,0
+29,Finance,Engineer,Other,High,10,3,0,2,4,3,5,3,0
+27,Sales,Analyst,Technical Degree,Low,2,0,0,1,4,4,0,3,0
+28,Sales,Analyst,Other,High,5,3,1,3,2,8,3,3,0
+35,Sales,Specialist,Other,Very High,1,2,0,4,4,1,2,3,0
+29,Sales,Manager,Technical Degree,High,9,6,0,4,3,17,3,3,0
+42,IT,Executive,Marketing,Medium,0,7,0,1,1,5,3,3,0
+49,Sales,Specialist,Technical Degree,Medium,13,0,1,1,4,22,5,3,1
+30,Marketing,Specialist,Life Sciences,High,1,5,1,1,3,5,1,3,0
+38,R&D,Specialist,Life Sciences,Medium,14,0,0,1,4,2,2,3,0
+40,Sales,Engineer,Life Sciences,Low,3,1,0,4,1,1,0,3,0
+40,IT,Engineer,Life Sciences,Medium,8,2,0,3,2,1,5,3,0
+36,Finance,Specialist,Medical,High,2,0,1,3,1,6,5,3,0
+42,R&D,Director,Marketing,High,16,4,0,1,4,1,2,3,0
+40,HR,Executive,Medical,Low,0,0,0,2,1,4,5,3,0
+24,Finance,Analyst,Other,Very High,1,0,0,4,1,8,0,3,0
+43,Sales,Analyst,Other,Medium,4,2,0,3,2,2,3,3,0
+43,Marketing,Manager,Technical Degree,High,0,3,0,1,4,1,4,3,0
+29,Marketing,Analyst,Life Sciences,High,1,7,1,2,1,13,6,3,0
+36,Finance,Analyst,Technical Degree,High,20,3,0,2,1,26,3,3,0
+42,Sales,Executive,Other,Very High,26,3,1,1,2,1,3,3,0
+34,Finance,Analyst,Life Sciences,Medium,3,1,0,4,3,1,2,3,0
+45,Sales,Executive,Marketing,High,17,0,0,3,4,28,4,4,0
+57,Sales,Engineer,Other,Low,5,0,0,2,3,1,0,3,0
+28,Sales,Executive,Technical Degree,High,2,2,0,3,3,30,3,3,0
+23,R&D,Engineer,Technical Degree,High,8,3,1,3,2,1,2,3,0
+38,IT,Executive,Other,High,7,1,1,2,2,18,7,3,0
+42,Finance,Specialist,Medical,Medium,31,3,0,1,4,3,3,3,0
+33,Finance,Director,Marketing,High,2,2,0,2,3,25,2,3,0
+49,R&D,Engineer,Other,Low,7,0,0,2,1,3,3,3,0
+23,R&D,Engineer,Other,Low,0,0,1,4,3,9,4,3,0
+42,R&D,Analyst,Technical Degree,High,0,5,1,3,2,1,3,3,0
+30,Marketing,Engineer,Life Sciences,Medium,0,3,1,1,1,2,1,3,0
+51,Sales,Executive,Life Sciences,High,35,6,0,3,1,13,0,3,0
+53,IT,Specialist,Life Sciences,Medium,11,0,0,2,2,6,8,3,0
+29,HR,Specialist,Technical Degree,Low,10,13,0,1,1,23,1,4,0
+31,R&D,Analyst,Life Sciences,High,4,0,0,1,3,5,5,3,0
+43,Finance,Executive,Other,Medium,2,0,0,1,2,18,1,4,0
+32,R&D,Executive,Medical,Low,1,15,0,1,4,5,3,3,0
+35,IT,Manager,Medical,High,2,0,0,4,2,30,1,3,0
+36,Marketing,Engineer,Medical,Medium,3,3,1,1,4,28,1,3,0
+18,R&D,Analyst,Life Sciences,High,9,0,1,2,4,3,1,3,0
+35,Sales,Specialist,Medical,Medium,5,2,0,4,2,19,1,3,0
+29,HR,Director,Life Sciences,High,0,7,0,2,2,16,1,3,0
+31,Marketing,Manager,Other,High,0,1,0,2,4,2,3,4,0
+48,Sales,Executive,Other,High,0,3,1,3,4,8,2,3,0
+24,HR,Engineer,Technical Degree,Low,3,0,1,1,1,1,9,3,0
+43,HR,Specialist,Technical Degree,High,18,2,1,1,2,16,2,3,0
+33,Finance,Manager,Marketing,High,7,1,1,2,2,1,5,3,0
+33,Sales,Executive,Other,High,11,0,0,1,1,1,3,3,0
+43,Finance,Specialist,Life Sciences,Medium,4,1,0,4,2,4,2,3,0
+39,Marketing,Specialist,Marketing,High,3,0,0,3,1,7,3,4,0
+41,Sales,Executive,Other,High,0,6,0,1,1,17,3,3,0
+44,Sales,Executive,Life Sciences,Low,14,1,1,1,2,30,3,3,0
+33,Marketing,Analyst,Other,Medium,10,0,0,4,3,5,2,3,0
+30,Sales,Specialist,Other,Very High,1,1,0,3,4,1,5,4,0
+26,IT,Executive,Life Sciences,Low,5,1,0,4,2,12,3,3,0
+28,R&D,Director,Other,Very High,4,4,1,2,3,7,2,4,0
+60,Sales,Director,Other,High,6,10,0,2,1,5,3,3,0
+47,IT,Manager,Other,High,20,1,0,1,3,3,4,3,0
+23,R&D,Engineer,Technical Degree,Medium,6,5,0,3,2,6,4,3,0
+24,R&D,Director,Medical,Low,5,2,0,2,2,3,0,3,0
+40,R&D,Analyst,Other,Very High,0,0,0,4,3,12,1,3,0
+40,HR,Executive,Life Sciences,Medium,0,3,0,2,2,7,4,3,0
+40,Sales,Engineer,Other,High,1,2,0,2,4,18,2,3,0
+33,R&D,Analyst,Technical Degree,Medium,0,3,1,4,3,7,4,3,0
+34,Marketing,Specialist,Technical Degree,Low,9,6,0,1,1,2,3,3,0
+38,Sales,Engineer,Other,Low,8,1,0,3,3,17,1,4,0
+36,Finance,Director,Marketing,Medium,1,6,1,1,3,7,3,3,0
+18,R&D,Analyst,Medical,Very High,12,4,0,4,3,2,0,3,0
+33,IT,Executive,Life Sciences,Medium,1,2,0,2,3,8,1,3,0
+28,Sales,Executive,Life Sciences,Medium,2,2,1,3,1,3,1,3,0
+37,Marketing,Analyst,Life Sciences,Medium,2,1,0,1,1,16,3,3,0
+60,R&D,Specialist,Life Sciences,Medium,3,12,0,4,1,5,2,3,0
+39,Sales,Director,Technical Degree,Medium,2,3,0,2,3,11,3,3,0
+33,Sales,Analyst,Medical,High,4,0,0,2,4,1,2,3,0
+44,Sales,Manager,Other,Medium,3,1,0,1,4,4,4,3,0
+40,R&D,Analyst,Other,Medium,30,2,1,4,1,30,4,3,0
+39,R&D,Analyst,Marketing,Low,0,0,0,2,4,14,5,3,0
+41,IT,Director,Other,Very High,1,0,0,2,4,1,4,4,0
+54,R&D,Executive,Medical,Low,0,1,1,3,4,2,3,3,0
+25,Sales,Specialist,Other,Low,6,1,0,2,4,3,2,3,0
+40,HR,Analyst,Technical Degree,High,0,1,0,1,4,9,4,3,0
+27,Finance,Engineer,Other,Medium,12,0,0,4,2,12,0,3,0
+40,Sales,Executive,Life Sciences,Medium,5,0,0,4,1,12,2,3,0
+27,Sales,Executive,Life Sciences,Medium,5,3,0,3,3,6,1,3,0
+32,Sales,Analyst,Life Sciences,High,5,2,0,4,4,14,2,4,0
+33,Finance,Director,Life Sciences,Low,1,0,1,1,2,5,2,3,0
+44,Finance,Engineer,Technical Degree,High,1,1,1,2,3,1,2,4,0
+44,R&D,Analyst,Technical Degree,High,2,2,1,3,2,7,6,3,0
+24,IT,Engineer,Technical Degree,Medium,6,0,1,4,4,27,6,3,0
+36,IT,Executive,Other,Medium,1,0,0,3,4,14,3,3,0
+29,HR,Engineer,Life Sciences,Medium,0,0,0,3,4,7,3,3,0
+24,IT,Analyst,Marketing,High,24,5,1,4,4,9,1,3,0
+34,Sales,Manager,Marketing,Medium,0,4,0,3,3,24,5,4,0
+33,Sales,Manager,Life Sciences,Medium,11,4,1,4,3,5,2,4,0
+57,Sales,Engineer,Medical,Medium,10,3,0,1,2,3,3,4,0
+39,Sales,Director,Other,Very High,2,3,0,4,1,30,2,3,0
+23,R&D,Analyst,Marketing,Medium,1,1,0,2,4,17,2,4,0
+30,Marketing,Specialist,Technical Degree,Very High,1,3,1,4,2,3,1,3,0
+45,Sales,Manager,Medical,Medium,8,0,0,2,2,5,4,4,0
+54,Sales,Executive,Technical Degree,Low,7,2,1,3,2,4,1,3,0
+21,R&D,Analyst,Medical,Low,10,4,0,4,4,1,1,3,0
+19,Marketing,Analyst,Medical,Medium,19,2,0,2,4,28,1,4,0
+52,R&D,Manager,Other,Low,8,1,1,4,2,4,3,4,0
+39,R&D,Specialist,Technical Degree,Low,1,0,0,4,4,18,3,3,0
+28,Sales,Executive,Technical Degree,Very High,1,3,0,4,2,1,6,3,0
+40,Sales,Specialist,Marketing,High,12,3,0,1,3,7,3,3,0
+18,Marketing,Executive,Life Sciences,High,1,6,0,2,4,1,1,3,0
+36,Marketing,Manager,Life Sciences,Low,0,1,0,1,3,13,4,3,0
+38,Sales,Analyst,Marketing,Low,8,4,0,1,1,7,2,3,0
+44,Marketing,Executive,Medical,Low,3,2,0,2,4,8,4,3,0
+26,HR,Analyst,Marketing,High,17,6,1,4,1,1,1,3,0
+36,IT,Engineer,Marketing,Very High,7,2,0,1,2,2,5,3,0
+27,R&D,Engineer,Technical Degree,Medium,0,2,1,1,4,1,1,3,0
+38,R&D,Manager,Marketing,Low,20,2,0,1,4,3,4,3,0
+27,R&D,Manager,Medical,Medium,2,4,0,4,4,8,7,3,0
+32,Finance,Director,Life Sciences,Medium,2,10,0,1,1,7,3,3,0
+27,Sales,Manager,Other,Medium,3,0,0,3,1,8,2,3,0
+41,Sales,Engineer,Marketing,High,0,0,0,2,2,7,2,3,0
+43,R&D,Executive,Marketing,High,4,8,0,3,3,2,3,3,0
+33,Finance,Specialist,Technical Degree,Low,0,2,0,4,3,2,4,3,0
+36,Sales,Manager,Technical Degree,Low,3,2,0,1,1,1,4,3,0
+22,Finance,Specialist,Marketing,Very High,3,1,0,2,4,17,8,4,0
+33,Marketing,Specialist,Marketing,Low,10,0,0,1,3,8,2,3,0
+35,Sales,Engineer,Medical,Low,11,4,0,4,3,1,1,3,0
+59,Finance,Director,Life Sciences,Low,1,4,1,2,1,1,4,3,0
+25,R&D,Executive,Life Sciences,Low,3,1,0,3,2,18,4,3,0
+49,IT,Engineer,Other,Medium,3,1,0,2,1,12,8,3,0
+44,Sales,Manager,Life Sciences,High,1,5,0,1,1,9,2,3,0
+38,Finance,Engineer,Other,Medium,11,0,1,2,4,4,1,3,0
+51,IT,Engineer,Technical Degree,Medium,8,6,0,4,1,2,3,3,0
+39,Marketing,Engineer,Other,High,1,0,1,4,4,30,4,3,0
+39,Finance,Manager,Other,Medium,3,2,0,2,2,14,1,3,0
+35,R&D,Manager,Life Sciences,High,0,8,1,4,4,3,2,3,1
+47,HR,Engineer,Marketing,High,6,3,1,4,2,16,1,4,0
+45,IT,Engineer,Technical Degree,Low,0,1,1,4,2,12,3,3,0
+30,HR,Specialist,Medical,High,29,3,0,3,2,3,1,3,0
+24,Sales,Executive,Other,Medium,10,1,0,1,1,5,1,3,0
+34,Marketing,Specialist,Other,Very High,3,0,0,4,4,1,4,4,0
+28,Finance,Director,Other,Medium,6,15,0,2,3,1,1,3,0
+35,Finance,Executive,Marketing,Very High,16,4,1,4,1,11,5,3,0
+47,Sales,Director,Medical,High,5,3,0,3,2,2,1,3,0
+31,Finance,Executive,Life Sciences,Low,1,1,0,2,3,15,2,3,0
+35,R&D,Engineer,Technical Degree,Medium,3,0,0,1,1,30,3,3,0
+36,Finance,Specialist,Marketing,Very High,12,0,0,2,3,1,4,3,0
+43,Sales,Executive,Medical,High,7,2,0,2,2,5,3,4,0
+18,Finance,Director,Technical Degree,Low,7,4,1,2,3,14,6,4,1
+30,Marketing,Executive,Life Sciences,High,14,2,0,2,3,14,3,3,0
+37,Sales,Manager,Technical Degree,Medium,15,5,0,4,2,12,2,4,0
+46,Marketing,Executive,Other,Low,17,0,0,1,3,3,2,3,0
+31,R&D,Engineer,Other,Medium,0,1,0,4,1,5,4,3,0
+19,IT,Analyst,Marketing,Low,5,0,0,3,3,8,2,3,0
+41,IT,Manager,Technical Degree,High,9,1,0,3,4,30,1,3,0
